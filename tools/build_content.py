@@ -187,8 +187,8 @@ for i, r in enumerate(old["RAW"]):
     q.update(FIX.get(qid, {}))
     questions.append(q)
 
-(ROOT / "content/themes.json").write_text(json.dumps({"version": 2, "themes": themes}, ensure_ascii=False, indent=1))
-(ROOT / "content/questions.json").write_text(json.dumps({"version": 2, "questions": questions}, ensure_ascii=False, indent=1))
+(ROOT / "tools/legacy_themes.json").write_text(json.dumps({"version": 2, "themes": themes}, ensure_ascii=False, indent=1))
+(ROOT / "tools/legacy_questions.json").write_text(json.dumps({"version": 2, "questions": questions}, ensure_ascii=False, indent=1))
 (ROOT / "content/sources.json").write_text(json.dumps({"checked": CHECKED, "sources": SOURCES}, ensure_ascii=False, indent=1))
 st = {}
 for q in questions: st[q["status"]] = st.get(q["status"], 0) + 1

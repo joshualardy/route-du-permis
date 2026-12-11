@@ -1,11 +1,11 @@
 // Service worker : met toute l'application en cache pour un usage hors connexion.
 // À chaque mise en ligne, changer CACHE (tools/release.py le fait automatiquement).
 // Les données de progression sont dans IndexedDB : une mise à jour du cache ne les touche jamais.
-const CACHE = "rdp-2.0.0-202612110718";
+const CACHE = "rdp-3.0.0-202612110801";
 const FILES = [
   "./", "index.html", "404.html", "manifest.webmanifest",
-  "css/app.css", "js/app.js", "js/config.js", "js/store.js", "js/progress.js", "js/sync.js",
-  "content/themes.json", "content/questions.json", "content/sources.json",
+  "css/app.css", "js/app.js", "js/config.js", "js/store.js", "js/progress.js", "js/sync.js", "js/signs.js", "js/scenes.js",
+  "content/course.json", "content/questions.json", "content/signs.json", "content/sources.json",
   "config/exam.json", "config/regions.json",
   "assets/fonts/overpass-latin-600-normal.woff2", "assets/fonts/overpass-latin-800-normal.woff2", "assets/fonts/overpass-latin-900-normal.woff2",
   "assets/fonts/atkinson-hyperlegible-latin-400-normal.woff2", "assets/fonts/atkinson-hyperlegible-latin-700-normal.woff2",

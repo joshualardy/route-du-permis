@@ -1,5 +1,25 @@
 # Historique
 
+## 3.0.0 (2026-12-11) : lot A
+
+Contenu
+- Nouvelle structure : 13 modules. Modules 1 (Fondamentaux), 2 (Signalisation) et 3 (Priorités) rédigés en entier : 23 chapitres structurés (objectifs, définitions, règle, exceptions, cas concrets, pièges, sanctions, récapitulatif), chaque paragraphe sourcé.
+- Catalogue des 190 panneaux officiels (séries A à F, art. 66 à 71), dessinés en vectoriel. Dessins simplifiés, formes et couleurs conformes au texte.
+- 408 questions dont 400 vérifiées : 80 écrites à la main pour les modules 1 à 3 (dont 12 schémas de carrefours vus du dessus), 250 questions de panneaux générées depuis le catalogue officiel, et les 80 questions précédentes reclassées.
+- Explication de chaque mauvaise réponse, en plus de la bonne.
+- Degrés d’infraction vérifiés sur la liste complète de l’AR du 30 septembre 2005 (refuser d’obéir à un agent : 3e degré ; ignorer ses gestes d’arrêt : 4e degré).
+- Modules 4 à 13 : version courte provisoire, réécriture complète dans les lots B et C.
+
+Application
+- Onglets : Parcours, Cours, Progrès, Réglages.
+- Bibliothèque des cours, sommaire par leçon, recherche (règles, définitions, panneaux).
+- Répétition espacée : une question n’est maîtrisée qu’après 3 bonnes réponses espacées dans le temps.
+- Types d’erreur : ponctuelle, récurrente, notion mal comprise.
+- Tableau de bord : maîtrise, théorie lue, objectifs du jour et de la semaine, chapitres par statut, erreurs, statistiques, badges.
+- Test de niveau (30 questions) accessible dès le début. Défi du jour. Séance de révision recommandée.
+- Examen blanc équilibré par module, avec chapitres à revoir et correction complète.
+- Réglages : Région de référence, objectif quotidien.
+
 ## 2.0.0 (2026-12-11)
 
 Passage du prototype dans Claude à une application installable. Phase 2, étapes 2 et 3 du plan d'audit.

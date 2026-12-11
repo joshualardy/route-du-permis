@@ -1,0 +1,1 @@
+import {signSVG} from "../js/signs.js";const codes=new URLSearchParams(location.search).get("c").split(",");document.getElementById("g").innerHTML=codes.map(c=>`<div class="c">${signSVG(c)||"??"}<b>${c}</b></div>`).join("");

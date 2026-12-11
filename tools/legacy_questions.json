@@ -1,0 +1,1774 @@
+{
+ "version": 2,
+ "questions": [
+  {
+   "id": "sig-1",
+   "theme": "sig",
+   "q": "Que signifie un panneau rond à bord rouge ?",
+   "o": [
+    "Une interdiction",
+    "Un danger",
+    "Une obligation"
+   ],
+   "a": 0,
+   "e": "Rond à bord rouge, c’est toujours une interdiction. Le danger est un triangle, l’obligation un rond bleu.",
+   "g": 0,
+   "refs": [
+    "art. 68"
+   ],
+   "sources": [
+    "AR1975"
+   ],
+   "status": "verifie",
+   "checked": "2026-12-11",
+   "code": "AR1975"
+  },
+  {
+   "id": "sig-2",
+   "theme": "sig",
+   "q": "Un panneau rond à fond bleu indique…",
+   "o": [
+    "Une obligation",
+    "Une information",
+    "Une fin d’interdiction"
+   ],
+   "a": 0,
+   "e": "Le rond bleu impose quelque chose : sens obligatoire, piste cyclable obligatoire, etc.",
+   "g": 0,
+   "refs": [
+    "art. 69"
+   ],
+   "sources": [
+    "AR1975"
+   ],
+   "status": "verifie",
+   "checked": "2026-12-11",
+   "code": "AR1975"
+  },
+  {
+   "id": "sig-3",
+   "theme": "sig",
+   "q": "Un panneau triangulaire pointe vers le haut, à bord rouge, annonce…",
+   "o": [
+    "Un danger",
+    "Une interdiction",
+    "Une route prioritaire"
+   ],
+   "a": 0,
+   "e": "Le triangle pointe en haut annonce un danger. Le triangle pointe en bas veut dire « céder le passage ».",
+   "g": 0,
+   "refs": [
+    "art. 66"
+   ],
+   "sources": [
+    "AR1975"
+   ],
+   "status": "verifie",
+   "checked": "2026-12-11",
+   "code": "AR1975"
+  },
+  {
+   "id": "sig-4",
+   "theme": "sig",
+   "q": "Le feu est rouge, mais un agent te fait signe de passer. Que fais-tu ?",
+   "o": [
+    "Je passe",
+    "J’attends le feu vert",
+    "Je klaxonne pour qu’il confirme"
+   ],
+   "a": 0,
+   "e": "Les injonctions d’un agent priment sur les feux.",
+   "g": 0,
+   "refs": [
+    "art. 6.1"
+   ],
+   "sources": [
+    "AR1975"
+   ],
+   "status": "verifie",
+   "checked": "2026-12-11",
+   "code": "AR1975"
+  },
+  {
+   "id": "sig-5",
+   "theme": "sig",
+   "q": "Tu roules à 50 km/h. Le feu passe à l’orange fixe alors que tu es encore à 50 m. Que fais-tu ?",
+   "o": [
+    "Je m’arrête",
+    "J’accélère pour passer",
+    "Je passe à vitesse constante"
+   ],
+   "a": 0,
+   "e": "À 50 m, tu as la place de freiner. L’orange fixe impose l’arrêt sauf si tu es trop près pour t’arrêter en sécurité.",
+   "g": 0,
+   "refs": [
+    "art. 61.1, 2°"
+   ],
+   "sources": [
+    "AR1975"
+   ],
+   "status": "verifie",
+   "checked": "2026-12-11",
+   "code": "AR1975"
+  },
+  {
+   "id": "sig-6",
+   "theme": "sig",
+   "q": "Feu rouge, tu veux tourner à droite et personne ne vient. Que fais-tu ?",
+   "o": [
+    "J’attends le vert",
+    "Je tourne prudemment",
+    "Je tourne si aucun piéton ne traverse"
+   ],
+   "a": 0,
+   "e": "Le rouge à droite n’existe pas pour les voitures en Belgique. Seule une flèche verte allumée t’autorise. Brûler un feu rouge est une faute grave.",
+   "g": 1,
+   "refs": [
+    "art. 61.1, 1°",
+    "AR 2005, 3e degré, 36°"
+   ],
+   "sources": [
+    "AR1975",
+    "AR2005"
+   ],
+   "status": "verifie",
+   "checked": "2026-12-11",
+   "code": "AR1975"
+  },
+  {
+   "id": "sig-7",
+   "theme": "sig",
+   "q": "Le feu orange clignote à un carrefour. Ça veut dire…",
+   "o": [
+    "Je passe prudemment en respectant les règles de priorité",
+    "J’ai la priorité",
+    "Je dois m’arrêter"
+   ],
+   "a": 0,
+   "e": "Orange clignotant : le feu ne règle plus le carrefour. Panneaux ou priorité de droite s’appliquent.",
+   "g": 0,
+   "refs": [
+    "art. 64.1",
+    "art. 6.3"
+   ],
+   "sources": [
+    "AR1975"
+   ],
+   "status": "verifie",
+   "checked": "2026-12-11",
+   "code": "AR1975"
+  },
+  {
+   "id": "sig-8",
+   "theme": "sig",
+   "q": "Ligne blanche continue au milieu, un tracteur lent devant toi. Peux-tu le dépasser ?",
+   "o": [
+    "Non, je reste derrière",
+    "Oui, s’il roule très lentement",
+    "Oui, si personne n’arrive en face"
+   ],
+   "a": 0,
+   "e": "Interdit de franchir une ligne continue, quel que soit le véhicule devant. C’est une faute grave.",
+   "g": 1,
+   "refs": [
+    "art. 72.2",
+    "AR 2005, 3e degré, 45°"
+   ],
+   "sources": [
+    "AR2005"
+   ],
+   "status": "verifie",
+   "checked": "2026-12-11",
+   "code": "AR1975"
+  },
+  {
+   "id": "sig-9",
+   "theme": "sig",
+   "q": "Une ligne jaune discontinue est tracée le long du trottoir. Elle signifie…",
+   "o": [
+    "Stationnement interdit",
+    "Zone de livraison",
+    "Stationnement payant"
+   ],
+   "a": 0,
+   "e": "La ligne jaune discontinue interdit le stationnement le long de ce bord.",
+   "g": 0,
+   "refs": [
+    "art. 75.1, 2°"
+   ],
+   "sources": [
+    "AR1975"
+   ],
+   "status": "verifie",
+   "checked": "2026-12-11",
+   "code": "AR1975"
+  },
+  {
+   "id": "sig-10",
+   "theme": "sig",
+   "q": "Feu rouge, avec une flèche verte allumée vers la droite. Tu veux tourner à droite.",
+   "o": [
+    "Je peux tourner en laissant passer piétons et cyclistes qui traversent",
+    "J’attends que le feu rouge passe au vert",
+    "Je tourne, j’ai la priorité sur tout le monde"
+   ],
+   "a": 0,
+   "e": "La flèche verte t’autorise dans sa direction, mais tu dois laisser passer les usagers qui traversent régulièrement.",
+   "g": 0,
+   "refs": [
+    "art. 61.1, 5°"
+   ],
+   "sources": [
+    "AR1975"
+   ],
+   "status": "verifie",
+   "checked": "2026-12-11",
+   "code": "AR1975"
+  },
+  {
+   "id": "prio-1",
+   "theme": "prio",
+   "q": "Carrefour sans aucun panneau. Une voiture arrive de ta droite.",
+   "o": [
+    "Je la laisse passer",
+    "Je passe, je roule plus vite",
+    "Celui qui arrive en premier passe"
+   ],
+   "a": 0,
+   "e": "Sans signalisation, c’est la priorité de droite.",
+   "g": 0,
+   "refs": [
+    "art. 12.3.1"
+   ],
+   "sources": [
+    "AR1975"
+   ],
+   "status": "verifie",
+   "checked": "2026-12-11",
+   "code": "AR1975"
+  },
+  {
+   "id": "prio-2",
+   "theme": "prio",
+   "q": "Tu roules sous un losange jaune. Au carrefour suivant, une voiture arrive de ta droite.",
+   "o": [
+    "J’ai la priorité, je passe en restant attentif",
+    "Je lui cède le passage",
+    "On s’arrête tous les deux"
+   ],
+   "a": 0,
+   "e": "Le losange jaune te met sur une route prioritaire, jusqu’au losange barré.",
+   "g": 0,
+   "refs": [
+    "art. 67.3 (B9)"
+   ],
+   "sources": [
+    "AR1975"
+   ],
+   "status": "verifie",
+   "checked": "2026-12-11",
+   "code": "AR1975"
+  },
+  {
+   "id": "prio-3",
+   "theme": "prio",
+   "q": "Panneau STOP, aucune voiture en vue. Que fais-tu ?",
+   "o": [
+    "Je m’arrête complètement à la ligne",
+    "Je ralentis fortement sans m’arrêter",
+    "Je passe, personne ne vient"
+   ],
+   "a": 0,
+   "e": "Au STOP, l’arrêt complet est toujours obligatoire, même sans trafic.",
+   "g": 0,
+   "refs": [
+    "art. 67.3 (B5)"
+   ],
+   "sources": [
+    "AR1975"
+   ],
+   "status": "verifie",
+   "checked": "2026-12-11",
+   "code": "AR1975"
+  },
+  {
+   "id": "prio-4",
+   "theme": "prio",
+   "q": "Tu arrives à un rond-point signalé, avec un triangle « céder le passage » à l’entrée.",
+   "o": [
+    "Je cède à ceux qui sont dans le rond-point",
+    "J’ai la priorité, ils viennent de ma gauche",
+    "Priorité de droite"
+   ],
+   "a": 0,
+   "e": "Dans un giratoire signalé, ceux qui y tournent déjà ont la priorité.",
+   "g": 0,
+   "refs": [
+    "art. 12.3.1"
+   ],
+   "sources": [
+    "AR1975"
+   ],
+   "status": "verifie",
+   "checked": "2026-12-11",
+   "code": "AR1975"
+  },
+  {
+   "id": "prio-5",
+   "theme": "prio",
+   "q": "Une ambulance arrive derrière toi, feux bleus et sirène.",
+   "o": [
+    "Je me range et lui libère le passage",
+    "Je garde ma vitesse, elle me dépassera",
+    "J’accélère pour ne pas la gêner"
+   ],
+   "a": 0,
+   "e": "Quand tu entends l’avertisseur sonore spécial, tu dois dégager la voie et céder le passage, au besoin en t’arrêtant. Ne pas le faire est une infraction du 3e degré.",
+   "g": 1,
+   "refs": [
+    "art. 37",
+    "art. 38",
+    "AR 2005, 3e degré, 21°"
+   ],
+   "sources": [
+    "AR1975",
+    "AR2005"
+   ],
+   "status": "verifie",
+   "checked": "2026-12-11",
+   "code": "AR1975"
+  },
+  {
+   "id": "prio-6",
+   "theme": "prio",
+   "q": "Carrefour sans signalisation. Un tram arrive de ta gauche.",
+   "o": [
+    "Je laisse passer le tram",
+    "Je passe, il vient de ma gauche",
+    "Le premier arrivé passe"
+   ],
+   "a": 0,
+   "e": "Sans signalisation contraire, le tram a la priorité, même s’il vient de gauche.",
+   "g": 0,
+   "refs": [
+    "art. 12.1"
+   ],
+   "sources": [
+    "AR1975"
+   ],
+   "status": "verifie",
+   "checked": "2026-12-11",
+   "code": "AR1975"
+  },
+  {
+   "id": "prio-7",
+   "theme": "prio",
+   "q": "Tu sors du parking d’un supermarché vers la rue.",
+   "o": [
+    "Je cède le passage à tous les usagers",
+    "J’ai la priorité de droite",
+    "Seuls les piétons passent avant moi"
+   ],
+   "a": 0,
+   "e": "Quitter un parking ou une propriété, c’est une manœuvre : tu cèdes à tout le monde.",
+   "g": 0,
+   "refs": [
+    "art. 12.4"
+   ],
+   "sources": [
+    "AR1975"
+   ],
+   "status": "verifie",
+   "checked": "2026-12-11",
+   "code": "AR1975"
+  },
+  {
+   "id": "prio-8",
+   "theme": "prio",
+   "q": "Tu tournes à gauche. Une voiture arrive en face et va tout droit.",
+   "o": [
+    "Je la laisse passer",
+    "Je passe, j’ai mis mon clignotant",
+    "Je passe si elle vient de ma droite"
+   ],
+   "a": 0,
+   "e": "En tournant à gauche, tu cèdes à ceux qui arrivent en face. Le refus de passage en tournant est une faute grave.",
+   "g": 1,
+   "refs": [
+    "art. 19.3, 3°",
+    "AR 2005, 3e degré, 12°"
+   ],
+   "sources": [
+    "AR1975",
+    "AR2005"
+   ],
+   "status": "verifie",
+   "checked": "2026-12-11",
+   "code": "AR1975"
+  },
+  {
+   "id": "prio-9",
+   "theme": "prio",
+   "q": "Tu débouches d’un chemin de terre sur une route asphaltée. Une voiture vient de ta gauche.",
+   "o": [
+    "Je lui cède le passage",
+    "Elle me cède, je viens de sa droite",
+    "Le plus rapide passe"
+   ],
+   "a": 0,
+   "e": "Un chemin de terre n’a pas la priorité de droite : tu cèdes à tous.",
+   "g": 0,
+   "refs": [
+    "art. 12.3.1"
+   ],
+   "sources": [
+    "AR1975"
+   ],
+   "status": "verifie",
+   "checked": "2026-12-11",
+   "code": "AR1975"
+  },
+  {
+   "id": "prio-10",
+   "theme": "prio",
+   "q": "Tu passes un losange jaune barré. Qu’est-ce que ça change ?",
+   "o": [
+    "La route n’est plus prioritaire, la priorité de droite reprend",
+    "Tu as la priorité au prochain carrefour",
+    "Tu dois t’arrêter"
+   ],
+   "a": 0,
+   "e": "Losange barré : fin de la route prioritaire. Sans autre panneau, retour à la priorité de droite.",
+   "g": 0,
+   "refs": [
+    "art. 67.3 (B11)",
+    "art. 12.3.1"
+   ],
+   "sources": [
+    "AR1975"
+   ],
+   "status": "verifie",
+   "checked": "2026-12-11",
+   "code": "AR1975"
+  },
+  {
+   "id": "vit-1",
+   "theme": "vit",
+   "q": "Agglomération à Bruxelles, aucun panneau de vitesse. Vitesse maximale ?",
+   "o": [
+    "30 km/h",
+    "50 km/h",
+    "20 km/h"
+   ],
+   "a": 0,
+   "e": "Depuis 2021, la Région de Bruxelles-Capitale est à 30 km/h par défaut en agglomération.",
+   "g": 1,
+   "refs": [
+    "art. 11.1",
+    "règle régionale bruxelloise"
+   ],
+   "sources": [
+    "POLVIT"
+   ],
+   "status": "verifie",
+   "checked": "2026-12-11",
+   "code": "AR1975"
+  },
+  {
+   "id": "vit-2",
+   "theme": "vit",
+   "q": "Agglomération en Wallonie, aucun panneau. Vitesse maximale ?",
+   "o": [
+    "50 km/h",
+    "30 km/h",
+    "70 km/h"
+   ],
+   "a": 0,
+   "e": "50 km/h en agglomération en Wallonie et en Flandre.",
+   "g": 1,
+   "refs": [
+    "art. 11.1"
+   ],
+   "sources": [
+    "AR1975"
+   ],
+   "status": "verifie",
+   "checked": "2026-12-11",
+   "code": "AR1975"
+  },
+  {
+   "id": "vit-3",
+   "theme": "vit",
+   "q": "Hors agglomération en Wallonie, route ordinaire. Vitesse maximale ?",
+   "o": [
+    "90 km/h",
+    "70 km/h",
+    "120 km/h"
+   ],
+   "a": 0,
+   "e": "La Wallonie garde 90 km/h hors agglomération.",
+   "g": 1,
+   "refs": [
+    "art. 11.2"
+   ],
+   "sources": [
+    "AR1975"
+   ],
+   "status": "verifie",
+   "checked": "2026-12-11",
+   "code": "AR1975"
+  },
+  {
+   "id": "vit-4",
+   "theme": "vit",
+   "q": "Hors agglomération en Flandre, route ordinaire. Vitesse maximale ?",
+   "o": [
+    "70 km/h",
+    "90 km/h",
+    "50 km/h"
+   ],
+   "a": 0,
+   "e": "La Flandre est passée à 70 km/h en 2017. Bruxelles aussi est à 70 km/h hors agglomération.",
+   "g": 1,
+   "refs": [
+    "art. 11.2"
+   ],
+   "sources": [
+    "AR1975",
+    "POLVIT"
+   ],
+   "status": "verifie",
+   "checked": "2026-12-11",
+   "code": "AR1975"
+  },
+  {
+   "id": "vit-5",
+   "theme": "vit",
+   "q": "Vitesse maximale sur autoroute pour une voiture ?",
+   "o": [
+    "120 km/h",
+    "130 km/h",
+    "110 km/h"
+   ],
+   "a": 0,
+   "e": "120 km/h dans les trois régions. Le 130 est français.",
+   "g": 1,
+   "refs": [
+    "art. 11.2, 1°"
+   ],
+   "sources": [
+    "AR1975"
+   ],
+   "status": "verifie",
+   "checked": "2026-12-11",
+   "code": "AR1975"
+  },
+  {
+   "id": "vit-6",
+   "theme": "vit",
+   "q": "Vitesse minimale sur autoroute, sauf circonstances ?",
+   "o": [
+    "70 km/h",
+    "50 km/h",
+    "Il n’y en a pas"
+   ],
+   "a": 0,
+   "e": "Il faut pouvoir rouler à 70 km/h au moins sur autoroute.",
+   "g": 0,
+   "refs": [
+    "art. 21.2"
+   ],
+   "sources": [
+    "AR1975"
+   ],
+   "status": "verifie",
+   "checked": "2026-12-11",
+   "code": "AR1975"
+  },
+  {
+   "id": "vit-7",
+   "theme": "vit",
+   "q": "Zone résidentielle ou zone de rencontre. Vitesse maximale ?",
+   "o": [
+    "20 km/h",
+    "30 km/h",
+    "10 km/h"
+   ],
+   "a": 0,
+   "e": "20 km/h : les piétons y circulent sur toute la largeur.",
+   "g": 1,
+   "refs": [
+    "art. 22bis, 3°"
+   ],
+   "sources": [
+    "AR1975"
+   ],
+   "status": "verifie",
+   "checked": "2026-12-11",
+   "code": "AR1975"
+  },
+  {
+   "id": "vit-8",
+   "theme": "vit",
+   "q": "Hors agglomération en Wallonie, route à 2 × 2 bandes séparées par une berme centrale.",
+   "o": [
+    "120 km/h",
+    "90 km/h",
+    "70 km/h"
+   ],
+   "a": 0,
+   "e": "Avec une berme centrale physique, la route à 2 × 2 bandes permet 120 km/h.",
+   "g": 1,
+   "refs": [
+    "art. 11.2"
+   ],
+   "sources": [
+    "AR1975"
+   ],
+   "status": "verifie",
+   "checked": "2026-12-11",
+   "code": "AR1975"
+  },
+  {
+   "id": "vit-9",
+   "theme": "vit",
+   "q": "Wallonie, route à 2 × 2 bandes séparées seulement par un marquage au sol.",
+   "o": [
+    "90 km/h",
+    "120 km/h",
+    "70 km/h"
+   ],
+   "a": 0,
+   "e": "Sans berme centrale, tu retombes sur la limite régionale : 90 km/h en Wallonie.",
+   "g": 1,
+   "refs": [
+    "art. 11.2, 2°"
+   ],
+   "sources": [
+    "AR1975"
+   ],
+   "status": "verifie",
+   "checked": "2026-12-11",
+   "code": "AR1975"
+  },
+  {
+   "id": "vit-10",
+   "theme": "vit",
+   "q": "Panneau 70 km/h, mais brouillard épais. À quelle vitesse roules-tu ?",
+   "o": [
+    "Moins vite, à une vitesse adaptée à la visibilité",
+    "70 km/h, c’est autorisé",
+    "70 km/h avec les feux de détresse"
+   ],
+   "a": 0,
+   "e": "La limite est un maximum. Tu dois toujours pouvoir t’arrêter dans la distance que tu vois.",
+   "g": 0,
+   "refs": [
+    "art. 10.1"
+   ],
+   "sources": [
+    "AR1975"
+   ],
+   "status": "verifie",
+   "checked": "2026-12-11",
+   "code": "AR1975"
+  },
+  {
+   "id": "dep-1",
+   "theme": "dep",
+   "q": "De quel côté dépasse-t-on normalement ?",
+   "o": [
+    "Par la gauche",
+    "Par la droite",
+    "Du côté le plus libre"
+   ],
+   "a": 0,
+   "e": "La règle générale est le dépassement par la gauche.",
+   "g": 0,
+   "refs": [
+    "art. 16.3"
+   ],
+   "sources": [
+    "AR1975"
+   ],
+   "status": "verifie",
+   "checked": "2026-12-11",
+   "code": "AR1975"
+  },
+  {
+   "id": "dep-2",
+   "theme": "dep",
+   "q": "La voiture devant toi met son clignotant à gauche et se place au milieu de la route pour tourner.",
+   "o": [
+    "Je la dépasse par la droite",
+    "Je la dépasse par la gauche",
+    "Interdit de la dépasser"
+   ],
+   "a": 0,
+   "e": "Un véhicule qui a indiqué qu’il tourne à gauche et s’est placé à gauche se dépasse par la droite.",
+   "g": 0,
+   "refs": [
+    "art. 16.3"
+   ],
+   "sources": [
+    "AR1975"
+   ],
+   "status": "verifie",
+   "checked": "2026-12-11",
+   "code": "AR1975"
+  },
+  {
+   "id": "dep-3",
+   "theme": "dep",
+   "q": "Peux-tu dépasser dans un virage sans visibilité si la route semble libre ?",
+   "o": [
+    "Non, jamais",
+    "Oui, si je vais vite",
+    "Oui, en klaxonnant"
+   ],
+   "a": 0,
+   "e": "Dépasser dans un virage ou au sommet d’une côte sans visibilité est une infraction du 4e degré.",
+   "g": 1,
+   "refs": [
+    "art. 17.2, 3°",
+    "AR 2005, 4e degré, 3°"
+   ],
+   "sources": [
+    "AR1975",
+    "AR2005"
+   ],
+   "status": "verifie",
+   "checked": "2026-12-11",
+   "code": "AR1975"
+  },
+  {
+   "id": "dep-4",
+   "theme": "dep",
+   "q": "Tu approches du sommet d’une côte, derrière une camionnette lente.",
+   "o": [
+    "Je reste derrière jusqu’à voir loin devant",
+    "Je dépasse vite avant le sommet",
+    "Je dépasse si la ligne est discontinue"
+   ],
+   "a": 0,
+   "e": "Sans visibilité suffisante au sommet d’une côte, le dépassement est interdit. Faute très grave.",
+   "g": 1,
+   "refs": [
+    "art. 17.2, 3°",
+    "AR 2005, 4e degré, 3°"
+   ],
+   "sources": [
+    "AR1975",
+    "AR2005"
+   ],
+   "status": "verifie",
+   "checked": "2026-12-11",
+   "code": "AR1975"
+  },
+  {
+   "id": "dep-5",
+   "theme": "dep",
+   "q": "En agglomération, quel écart minimum pour dépasser un cycliste ?",
+   "o": [
+    "1 mètre",
+    "50 centimètres",
+    "2 mètres"
+   ],
+   "a": 0,
+   "e": "Au moins 1 m en agglomération.",
+   "g": 0,
+   "refs": [
+    "art. 40ter"
+   ],
+   "sources": [
+    "AR1975"
+   ],
+   "status": "verifie",
+   "checked": "2026-12-11",
+   "code": "AR1975"
+  },
+  {
+   "id": "dep-6",
+   "theme": "dep",
+   "q": "Hors agglomération, quel écart minimum pour dépasser un cycliste ?",
+   "o": [
+    "1,5 mètre",
+    "1 mètre",
+    "50 centimètres"
+   ],
+   "a": 0,
+   "e": "Au moins 1,5 m hors agglomération.",
+   "g": 0,
+   "refs": [
+    "art. 40ter"
+   ],
+   "sources": [
+    "AR1975"
+   ],
+   "status": "verifie",
+   "checked": "2026-12-11",
+   "code": "AR1975"
+  },
+  {
+   "id": "dep-7",
+   "theme": "dep",
+   "q": "Une voiture te dépasse. Que fais-tu ?",
+   "o": [
+    "Je reste à droite sans accélérer",
+    "J’accélère pour l’aider à passer vite",
+    "Je freine fort"
+   ],
+   "a": 0,
+   "e": "Celui qui est dépassé ne doit pas accélérer et serre à droite.",
+   "g": 0,
+   "refs": [
+    "art. 16.7"
+   ],
+   "sources": [
+    "AR1975"
+   ],
+   "status": "verifie",
+   "checked": "2026-12-11",
+   "code": "AR1975"
+  },
+  {
+   "id": "dep-8",
+   "theme": "dep",
+   "q": "Panneau rond à bord rouge : une voiture rouge à côté d’une voiture noire. Il signifie…",
+   "o": [
+    "Interdiction de dépasser par la gauche un véhicule attelé ou à plus de deux roues",
+    "Voitures en double file autorisées",
+    "Fin d’interdiction de dépasser"
+   ],
+   "a": 0,
+   "e": "C’est le signal C35. Tu peux encore dépasser un deux-roues. Ne pas respecter ce signal est une infraction du 3e degré.",
+   "g": 1,
+   "refs": [
+    "art. 68.3 (C35)",
+    "AR 2005, 3e degré, 43°"
+   ],
+   "sources": [
+    "AR1975",
+    "AR2005"
+   ],
+   "status": "verifie",
+   "checked": "2026-12-11",
+   "code": "AR1975"
+  },
+  {
+   "id": "dep-9",
+   "theme": "dep",
+   "q": "Tu viens de dépasser une voiture. Ensuite ?",
+   "o": [
+    "Je reviens à droite dès que possible sans la gêner",
+    "Je reste à gauche jusqu’à la sortie",
+    "Je me rabats juste devant elle"
+   ],
+   "a": 0,
+   "e": "Retour à droite dès que tu peux, en laissant assez d’espace au véhicule dépassé.",
+   "g": 0,
+   "refs": [
+    "art. 16.6"
+   ],
+   "sources": [
+    "AR1975"
+   ],
+   "status": "verifie",
+   "checked": "2026-12-11",
+   "code": "AR1975"
+  },
+  {
+   "id": "dep-10",
+   "theme": "dep",
+   "q": "Avant de commencer un dépassement, que dois-tu faire ?",
+   "o": [
+    "Rétroviseurs, angle mort, puis clignotant",
+    "Clignotant seulement",
+    "Klaxonner puis déboîter"
+   ],
+   "a": 0,
+   "e": "Tu vérifies que personne ne te dépasse déjà, puis tu annonces ta manœuvre.",
+   "g": 0,
+   "refs": [
+    "art. 16.4, 1°"
+   ],
+   "sources": [
+    "AR1975"
+   ],
+   "status": "verifie",
+   "checked": "2026-12-11",
+   "code": "AR1975"
+  },
+  {
+   "id": "stat-1",
+   "theme": "stat",
+   "q": "Quelle est la différence entre arrêt et stationnement ?",
+   "o": [
+    "L’arrêt dure le temps de faire monter, descendre ou charger",
+    "L’arrêt dure moins de 15 minutes",
+    "Il n’y en a pas"
+   ],
+   "a": 0,
+   "e": "L’arrêt dure le temps de faire monter ou descendre quelqu’un, ou de charger. Au-delà, tu stationnes. Faire le plein ou recharger une voiture électrique compte comme du stationnement.",
+   "g": 0,
+   "refs": [
+    "art. 2.22",
+    "art. 2.23"
+   ],
+   "sources": [
+    "AR1975"
+   ],
+   "status": "verifie",
+   "checked": "2026-12-11",
+   "code": "AR1975"
+  },
+  {
+   "id": "stat-2",
+   "theme": "stat",
+   "q": "Rue à double sens. De quel côté stationnes-tu ?",
+   "o": [
+    "À droite dans le sens de la marche",
+    "Des deux côtés",
+    "Côté le moins chargé"
+   ],
+   "a": 0,
+   "e": "Dans une rue à double sens, tu te ranges à droite.",
+   "g": 0,
+   "refs": [
+    "art. 23.1, 1°"
+   ],
+   "sources": [
+    "AR1975"
+   ],
+   "status": "verifie",
+   "checked": "2026-12-11",
+   "code": "AR1975"
+  },
+  {
+   "id": "stat-3",
+   "theme": "stat",
+   "q": "Rue à sens unique, sans signalisation particulière. Où peux-tu stationner ?",
+   "o": [
+    "Des deux côtés",
+    "Seulement à droite",
+    "Seulement à gauche"
+   ],
+   "a": 0,
+   "e": "En sens unique, les deux côtés sont permis si rien ne l’interdit.",
+   "g": 0,
+   "refs": [
+    "art. 23.1, 1°"
+   ],
+   "sources": [
+    "AR1975"
+   ],
+   "status": "verifie",
+   "checked": "2026-12-11",
+   "code": "AR1975"
+  },
+  {
+   "id": "stat-4",
+   "theme": "stat",
+   "q": "Distance minimale avant un passage pour piétons pour t’arrêter ou stationner ?",
+   "o": [
+    "5 mètres",
+    "3 mètres",
+    "10 mètres"
+   ],
+   "a": 0,
+   "e": "Arrêt et stationnement sont interdits sur le passage et à moins de 5 m avant.",
+   "g": 0,
+   "refs": [
+    "art. 24, 4°"
+   ],
+   "sources": [
+    "AR1975"
+   ],
+   "status": "verifie",
+   "checked": "2026-12-11",
+   "code": "AR1975"
+  },
+  {
+   "id": "stat-5",
+   "theme": "stat",
+   "q": "Distance minimale d’un carrefour pour t’arrêter ou stationner ?",
+   "o": [
+    "5 mètres",
+    "2 mètres",
+    "15 mètres"
+   ],
+   "a": 0,
+   "e": "Pas d’arrêt ni de stationnement à moins de 5 m du carrefour.",
+   "g": 0,
+   "refs": [
+    "art. 24, 7°"
+   ],
+   "sources": [
+    "AR1975"
+   ],
+   "status": "verifie",
+   "checked": "2026-12-11",
+   "code": "AR1975"
+  },
+  {
+   "id": "stat-6",
+   "theme": "stat",
+   "q": "Zone bleue, sans autre indication. Combien de temps peux-tu rester ?",
+   "o": [
+    "2 heures avec le disque",
+    "1 heure sans disque",
+    "Illimité"
+   ],
+   "a": 0,
+   "e": "Zone bleue : disque obligatoire les jours ouvrables de 9 h à 18 h, 2 heures maximum, sauf autre indication.",
+   "g": 0,
+   "refs": [
+    "art. 27.1.2"
+   ],
+   "sources": [
+    "AR1975"
+   ],
+   "status": "verifie",
+   "checked": "2026-12-11",
+   "code": "AR1975"
+  },
+  {
+   "id": "stat-7",
+   "theme": "stat",
+   "q": "Peux-tu t’arrêter une minute sur une piste cyclable pour déposer quelqu’un ?",
+   "o": [
+    "Non",
+    "Oui, avec les feux de détresse",
+    "Oui, si aucun cycliste ne vient"
+   ],
+   "a": 0,
+   "e": "Arrêt et stationnement sont interdits sur les pistes cyclables.",
+   "g": 0,
+   "refs": [
+    "art. 24, 2°"
+   ],
+   "sources": [
+    "AR1975"
+   ],
+   "status": "verifie",
+   "checked": "2026-12-11",
+   "code": "AR1975"
+  },
+  {
+   "id": "stat-8",
+   "theme": "stat",
+   "q": "Qui peut utiliser une place réservée aux personnes handicapées ?",
+   "o": [
+    "Seulement un véhicule avec la carte spéciale",
+    "Tout le monde pour 10 minutes",
+    "Les livreurs"
+   ],
+   "a": 0,
+   "e": "La carte de stationnement pour personnes handicapées doit être visible.",
+   "g": 0,
+   "refs": [
+    "art. 27bis",
+    "art. 25.1, 14°"
+   ],
+   "sources": [
+    "AR1975"
+   ],
+   "status": "verifie",
+   "checked": "2026-12-11",
+   "code": "AR1975"
+  },
+  {
+   "id": "stat-9",
+   "theme": "stat",
+   "q": "Devant l’entrée du garage d’un voisin…",
+   "o": [
+    "Le stationnement est interdit",
+    "Je peux rester 2 heures",
+    "Je peux stationner si je reste dans la voiture"
+   ],
+   "a": 0,
+   "e": "Stationner devant un accès carrossable est interdit.",
+   "g": 0,
+   "refs": [
+    "art. 25.1, 3°"
+   ],
+   "sources": [
+    "AR1975"
+   ],
+   "status": "verifie",
+   "checked": "2026-12-11",
+   "code": "AR1975"
+  },
+  {
+   "id": "stat-10",
+   "theme": "stat",
+   "q": "Tu quittes ta place de stationnement le long du trottoir.",
+   "o": [
+    "Je cède le passage à tous",
+    "J’ai la priorité, je suis à droite",
+    "Je passe en mettant mon clignotant"
+   ],
+   "a": 0,
+   "e": "Quitter un stationnement est une manœuvre : tu cèdes à tous.",
+   "g": 0,
+   "refs": [
+    "art. 12.4"
+   ],
+   "sources": [
+    "AR1975"
+   ],
+   "status": "verifie",
+   "checked": "2026-12-11",
+   "code": "AR1975"
+  },
+  {
+   "id": "auto-1",
+   "theme": "auto",
+   "q": "Tu t’insères sur l’autoroute depuis la bande d’accélération.",
+   "o": [
+    "Je cède le passage à ceux déjà sur l’autoroute",
+    "Ils doivent me laisser entrer",
+    "Je m’arrête au bout de la bande"
+   ],
+   "a": 0,
+   "e": "Tu prends leur vitesse sur la bande d’accélération et tu t’insères dans un espace libre.",
+   "g": 0,
+   "refs": [],
+   "sources": [],
+   "status": "a_verifier",
+   "checked": "2026-12-11",
+   "code": "AR1975"
+  },
+  {
+   "id": "auto-2",
+   "theme": "auto",
+   "q": "Tu as raté ta sortie sur l’autoroute.",
+   "o": [
+    "Je continue jusqu’à la suivante",
+    "Je fais marche arrière sur la bande d’arrêt d’urgence",
+    "Je m’arrête et j’attends un trou"
+   ],
+   "a": 0,
+   "e": "Marche arrière sur autoroute : infraction du 4e degré.",
+   "g": 1,
+   "refs": [
+    "art. 21.4",
+    "AR 2005, 4e degré, 5°"
+   ],
+   "sources": [
+    "AR1975",
+    "AR2005"
+   ],
+   "status": "verifie",
+   "checked": "2026-12-11",
+   "code": "AR1975"
+  },
+  {
+   "id": "auto-3",
+   "theme": "auto",
+   "q": "Quand peux-tu utiliser la bande d’arrêt d’urgence ?",
+   "o": [
+    "Jamais pour circuler, sauf exceptions (véhicules prioritaires en mission, dépanneuses…) ; on s’y arrête seulement en cas de panne",
+    "Pour doubler un bouchon",
+    "Pour une pause"
+   ],
+   "a": 0,
+   "e": "Circuler sur la bande d’arrêt d’urgence est interdit, sauf pour quelques services listés. Infraction du 3e degré. On ne s’y immobilise qu’en cas de force majeure, comme une panne.",
+   "g": 1,
+   "refs": [
+    "art. 9.7",
+    "AR 2005, 3e degré, 3°"
+   ],
+   "sources": [
+    "AR1975",
+    "AR2005"
+   ],
+   "status": "verifie",
+   "checked": "2026-12-11",
+   "code": "AR1975"
+  },
+  {
+   "id": "auto-4",
+   "theme": "auto",
+   "q": "Panne sur l’autoroute. À quelle distance places-tu le triangle ?",
+   "o": [
+    "Au moins 100 m",
+    "Au moins 30 m",
+    "10 m"
+   ],
+   "a": 0,
+   "e": "100 m sur autoroute, 30 m sur les autres routes.",
+   "g": 0,
+   "refs": [
+    "art. 51.2"
+   ],
+   "sources": [
+    "AR1975"
+   ],
+   "status": "verifie",
+   "checked": "2026-12-11",
+   "code": "AR1975"
+  },
+  {
+   "id": "auto-5",
+   "theme": "auto",
+   "q": "Sur autoroute à trois bandes, tu as fini de dépasser un camion.",
+   "o": [
+    "Je reviens vers la droite",
+    "Je reste au milieu",
+    "Je reste à gauche, c’est plus fluide"
+   ],
+   "a": 0,
+   "e": "Règle générale : tu te tiens le plus près possible du bord droit, et tu reprends ta place à droite dès que les circonstances le permettent.",
+   "g": 0,
+   "refs": [
+    "art. 9.3.1"
+   ],
+   "sources": [
+    "AR1975"
+   ],
+   "status": "verifie",
+   "checked": "2026-12-11",
+   "code": "AR1975"
+  },
+  {
+   "id": "auto-6",
+   "theme": "auto",
+   "q": "Dans un embouteillage, la file de droite avance plus vite que la tienne.",
+   "o": [
+    "C’est permis quand la circulation roule en files",
+    "C’est un dépassement par la droite interdit",
+    "Je dois ralentir pour rester à sa hauteur"
+   ],
+   "a": 0,
+   "e": "Quand la circulation se fait en files, le fait qu’une file roule plus vite qu’une autre n’est pas un dépassement. Exception : à l’approche d’un passage pour piétons non réglé.",
+   "g": 0,
+   "refs": [
+    "art. 16.2"
+   ],
+   "sources": [
+    "AR1975"
+   ],
+   "status": "verifie",
+   "checked": "2026-12-11",
+   "code": "AR1975"
+  },
+  {
+   "id": "auto-7",
+   "theme": "auto",
+   "q": "Qui n’a pas le droit de circuler sur l’autoroute ?",
+   "o": [
+    "Cyclistes, cyclomoteurs et piétons",
+    "Les camionnettes",
+    "Les motos"
+   ],
+   "a": 0,
+   "e": "L’autoroute est réservée aux véhicules capables de rouler à 70 km/h.",
+   "g": 0,
+   "refs": [
+    "art. 21.1"
+   ],
+   "sources": [
+    "AR1975"
+   ],
+   "status": "verifie",
+   "checked": "2026-12-11",
+   "code": "AR1975"
+  },
+  {
+   "id": "auto-8",
+   "theme": "auto",
+   "q": "Tu vois une ouverture dans la berme centrale. Tu veux faire demi-tour.",
+   "o": [
+    "C’est interdit",
+    "Permis s’il n’y a personne",
+    "Permis la nuit"
+   ],
+   "a": 0,
+   "e": "Demi-tour sur autoroute : infraction du 4e degré.",
+   "g": 1,
+   "refs": [
+    "art. 21.4",
+    "AR 2005, 4e degré, 5°"
+   ],
+   "sources": [
+    "AR1975",
+    "AR2005"
+   ],
+   "status": "verifie",
+   "checked": "2026-12-11",
+   "code": "AR1975"
+  },
+  {
+   "id": "auto-9",
+   "theme": "auto",
+   "q": "Quelle distance garder avec la voiture devant toi ?",
+   "o": [
+    "Au moins 2 secondes",
+    "Au moins 1 seconde",
+    "10 mètres"
+   ],
+   "a": 0,
+   "e": "La loi exige une distance de sécurité suffisante selon ta vitesse. Les 2 secondes sont un repère conseillé pour l’estimer.",
+   "g": 0,
+   "refs": [
+    "art. 10.1, 2° (distance suffisante)"
+   ],
+   "sources": [
+    "AR1975"
+   ],
+   "status": "conseil",
+   "checked": "2026-12-11",
+   "code": "AR1975"
+  },
+  {
+   "id": "auto-10",
+   "theme": "auto",
+   "q": "Peux-tu t’arrêter sur la bande d’arrêt d’urgence pour régler ton GPS ?",
+   "o": [
+    "Non",
+    "Oui, avec les feux de détresse",
+    "Oui, moins de 5 minutes"
+   ],
+   "a": 0,
+   "e": "Régler un GPS n’est pas une nécessité. Sors à la prochaine aire.",
+   "g": 0,
+   "refs": [
+    "art. 21.4",
+    "art. 9.7"
+   ],
+   "sources": [
+    "AR1975"
+   ],
+   "status": "verifie",
+   "checked": "2026-12-11",
+   "code": "AR1975"
+  },
+  {
+   "id": "vul-1",
+   "theme": "vul",
+   "q": "Un piéton attend au bord du passage pour piétons.",
+   "o": [
+    "Je m’arrête et le laisse traverser",
+    "Je passe, il n’est pas encore engagé",
+    "Je klaxonne pour le prévenir"
+   ],
+   "a": 0,
+   "e": "Un piéton sur le point de s’engager a la priorité. Faute grave sinon.",
+   "g": 1,
+   "refs": [
+    "art. 40.4.2",
+    "AR 2005, 3e degré, 27°"
+   ],
+   "sources": [
+    "AR1975",
+    "AR2005"
+   ],
+   "status": "verifie",
+   "checked": "2026-12-11",
+   "code": "AR1975"
+  },
+  {
+   "id": "vul-2",
+   "theme": "vul",
+   "q": "Tu tournes à droite au feu vert. Un piéton traverse la rue où tu entres.",
+   "o": [
+    "Je le laisse traverser",
+    "J’ai le vert, je passe",
+    "Je passe derrière lui sans ralentir"
+   ],
+   "a": 0,
+   "e": "Le piéton engagé sur le passage passe avant toi, même avec ton feu vert.",
+   "g": 1,
+   "refs": [
+    "art. 19.5",
+    "AR 2005, 3e degré, 26°"
+   ],
+   "sources": [
+    "AR1975",
+    "AR2005"
+   ],
+   "status": "verifie",
+   "checked": "2026-12-11",
+   "code": "AR1975"
+  },
+  {
+   "id": "vul-3",
+   "theme": "vul",
+   "q": "Tu entres dans une zone cyclable (panneau F111), derrière deux cyclistes.",
+   "o": [
+    "Je reste derrière eux, 30 km/h maximum",
+    "Je les dépasse avec 1 m d’écart",
+    "Je klaxonne pour qu’ils se rangent"
+   ],
+   "a": 0,
+   "e": "Dans une zone cyclable, les véhicules à moteur sont admis mais ne peuvent pas dépasser les cyclistes, et la vitesse ne dépasse jamais 30 km/h.",
+   "g": 0,
+   "refs": [
+    "art. 22novies",
+    "art. 71.2 (F111)"
+   ],
+   "sources": [
+    "AR1975"
+   ],
+   "status": "verifie",
+   "checked": "2026-12-11",
+   "code": "AR1975"
+  },
+  {
+   "id": "vul-4",
+   "theme": "vul",
+   "q": "Dans une zone de rencontre, les piétons…",
+   "o": [
+    "Peuvent utiliser toute la largeur de la voie",
+    "Doivent rester sur le trottoir",
+    "Cèdent le passage aux voitures"
+   ],
+   "a": 0,
+   "e": "Zone de rencontre : 20 km/h, et les piétons peuvent utiliser toute la largeur de la voie.",
+   "g": 0,
+   "refs": [
+    "art. 22bis, 1°"
+   ],
+   "sources": [
+    "AR1975"
+   ],
+   "status": "verifie",
+   "checked": "2026-12-11",
+   "code": "AR1975"
+  },
+  {
+   "id": "vul-5",
+   "theme": "vul",
+   "q": "En agglomération, un bus met son clignotant pour quitter son arrêt.",
+   "o": [
+    "Je ralentis et le laisse partir",
+    "Je passe, il doit attendre",
+    "Je klaxonne"
+   ],
+   "a": 0,
+   "e": "En agglomération, tu dois permettre au bus de quitter un arrêt signalé.",
+   "g": 0,
+   "refs": [
+    "art. 39"
+   ],
+   "sources": [
+    "AR1975"
+   ],
+   "status": "verifie",
+   "checked": "2026-12-11",
+   "code": "AR1975"
+  },
+  {
+   "id": "vul-6",
+   "theme": "vul",
+   "q": "Un tram est arrêté à un arrêt sans refuge. Des voyageurs descendent sur la chaussée.",
+   "o": [
+    "Je m’arrête et les laisse passer",
+    "Je passe lentement à côté",
+    "Je dépasse le tram par la gauche"
+   ],
+   "a": 0,
+   "e": "Sans refuge, les voyageurs traversent ta voie : tu t’arrêtes.",
+   "g": 0,
+   "refs": [
+    "art. 40.3.2"
+   ],
+   "sources": [
+    "AR1975"
+   ],
+   "status": "verifie",
+   "checked": "2026-12-11",
+   "code": "AR1975"
+  },
+  {
+   "id": "vul-7",
+   "theme": "vul",
+   "q": "Avant d’ouvrir ta portière côté rue…",
+   "o": [
+    "Je regarde dans le rétroviseur et derrière moi",
+    "J’ouvre doucement",
+    "J’allume les feux de détresse"
+   ],
+   "a": 0,
+   "e": "Le code interdit d’ouvrir une portière sans s’être assuré que ça ne crée ni danger ni gêne. Regarde dans le rétroviseur et par-dessus ton épaule.",
+   "g": 0,
+   "refs": [
+    "art. 28"
+   ],
+   "sources": [
+    "AR1975"
+   ],
+   "status": "verifie",
+   "checked": "2026-12-11",
+   "code": "AR1975"
+  },
+  {
+   "id": "vul-8",
+   "theme": "vul",
+   "q": "Tu transportes un enfant de 1,20 m.",
+   "o": [
+    "Il doit être dans un siège ou rehausseur adapté",
+    "La ceinture suffit",
+    "Il peut voyager à l’avant sans siège"
+   ],
+   "a": 0,
+   "e": "Moins de 1,35 m : dispositif de retenue adapté obligatoire. Faute grave sinon.",
+   "g": 1,
+   "refs": [
+    "art. 35.1.1",
+    "AR 2005, 3e degré, 20°"
+   ],
+   "sources": [
+    "AR1975",
+    "AR2005"
+   ],
+   "status": "verifie",
+   "checked": "2026-12-11",
+   "code": "AR1975"
+  },
+  {
+   "id": "vul-9",
+   "theme": "vul",
+   "q": "Au feu rouge, un sas vélo est peint devant la ligne habituelle.",
+   "o": [
+    "Je m’arrête avant la première ligne",
+    "Je m’arrête dans le sas s’il est vide",
+    "Le sas est réservé aux motos"
+   ],
+   "a": 0,
+   "e": "Le sas vélo est réservé aux cyclistes. Les voitures s’arrêtent avant.",
+   "g": 0,
+   "refs": [],
+   "sources": [],
+   "status": "a_verifier",
+   "checked": "2026-12-11",
+   "code": "AR1975"
+  },
+  {
+   "id": "vul-10",
+   "theme": "vul",
+   "q": "Un ballon roule sur la route devant toi.",
+   "o": [
+    "Je ralentis, un enfant peut suivre",
+    "Je l’évite et je continue",
+    "J’accélère pour le dépasser"
+   ],
+   "a": 0,
+   "e": "Un ballon annonce souvent un enfant qui court derrière.",
+   "g": 0,
+   "refs": [],
+   "sources": [],
+   "status": "conseil",
+   "checked": "2026-12-11",
+   "code": "AR1975"
+  },
+  {
+   "id": "cond-1",
+   "theme": "cond",
+   "q": "Taux d’alcool maximum pour un conducteur ordinaire ?",
+   "o": [
+    "0,5 g/l de sang",
+    "0,8 g/l de sang",
+    "0,2 g/l de sang"
+   ],
+   "a": 0,
+   "e": "0,5 g/l, soit 0,22 mg/l d’air expiré. 0,2 g/l pour les conducteurs professionnels.",
+   "g": 0,
+   "refs": [
+    "loi du 16 mars 1968, art. 34"
+   ],
+   "sources": [
+    "LOI1968"
+   ],
+   "status": "verifie",
+   "checked": "2026-12-11",
+   "code": "AR1975"
+  },
+  {
+   "id": "cond-2",
+   "theme": "cond",
+   "q": "Arrêté au feu rouge, peux-tu tenir ton GSM en main pour lire un message ?",
+   "o": [
+    "Non",
+    "Oui, la voiture est à l’arrêt",
+    "Oui, quelques secondes"
+   ],
+   "a": 0,
+   "e": "Le GSM tenu en main est interdit dès que tu conduis, arrêt au feu compris. C’est une infraction du 3e degré : faute grave à l’examen.",
+   "g": 1,
+   "refs": [
+    "art. 8.4",
+    "AR 2005, 3e degré, 2°"
+   ],
+   "sources": [
+    "AR1975",
+    "AR2005"
+   ],
+   "status": "verifie",
+   "checked": "2026-12-11",
+   "code": "AR1975"
+  },
+  {
+   "id": "cond-3",
+   "theme": "cond",
+   "q": "La ceinture à l’arrière est…",
+   "o": [
+    "Obligatoire",
+    "Conseillée",
+    "Obligatoire seulement sur autoroute"
+   ],
+   "a": 0,
+   "e": "Tout le monde s’attache, à l’avant comme à l’arrière.",
+   "g": 0,
+   "refs": [
+    "art. 35.1.1"
+   ],
+   "sources": [
+    "AR1975"
+   ],
+   "status": "verifie",
+   "checked": "2026-12-11",
+   "code": "AR1975"
+  },
+  {
+   "id": "cond-4",
+   "theme": "cond",
+   "q": "Long trajet en voiture. Tous les combien faire une pause ?",
+   "o": [
+    "Environ toutes les 2 heures",
+    "Toutes les 5 heures",
+    "Seulement quand on a sommeil"
+   ],
+   "a": 0,
+   "e": "La fatigue arrive avant qu’on la sente. Une pause toutes les 2 heures environ.",
+   "g": 0,
+   "refs": [],
+   "sources": [],
+   "status": "conseil",
+   "checked": "2026-12-11",
+   "code": "AR1975"
+  },
+  {
+   "id": "cond-5",
+   "theme": "cond",
+   "q": "De nuit en feux de route, une voiture arrive en face.",
+   "o": [
+    "Je passe en feux de croisement",
+    "Je garde mes feux de route",
+    "J’éteins tout"
+   ],
+   "a": 0,
+   "e": "Les feux de route éblouissent. Tu passes en croisement pour croiser ou suivre quelqu’un.",
+   "g": 0,
+   "refs": [
+    "art. 30.1, 1°"
+   ],
+   "sources": [
+    "AR1975"
+   ],
+   "status": "verifie",
+   "checked": "2026-12-11",
+   "code": "AR1975"
+  },
+  {
+   "id": "cond-6",
+   "theme": "cond",
+   "q": "Quand peux-tu allumer les feux de brouillard arrière ?",
+   "o": [
+    "Quand la visibilité est sous 100 m",
+    "Dès qu’il pleut",
+    "La nuit hors agglomération"
+   ],
+   "a": 0,
+   "e": "Seulement par brouillard, neige ou forte pluie réduisant la visibilité sous 100 m.",
+   "g": 0,
+   "refs": [
+    "art. 30.1, 2°"
+   ],
+   "sources": [
+    "AR1975"
+   ],
+   "status": "verifie",
+   "checked": "2026-12-11",
+   "code": "AR1975"
+  },
+  {
+   "id": "cond-7",
+   "theme": "cond",
+   "q": "Sur route mouillée, ta distance de freinage…",
+   "o": [
+    "Peut doubler",
+    "Reste la même",
+    "Diminue grâce à l’eau"
+   ],
+   "a": 0,
+   "e": "L’adhérence baisse, la distance de freinage peut doubler. Augmente tes distances.",
+   "g": 0,
+   "refs": [],
+   "sources": [],
+   "status": "conseil",
+   "checked": "2026-12-11",
+   "code": "AR1975"
+  },
+  {
+   "id": "cond-8",
+   "theme": "cond",
+   "q": "Quel équipement est obligatoire dans une voiture belge ?",
+   "o": [
+    "Triangle, gilet fluorescent, extincteur, trousse de secours",
+    "Triangle seulement",
+    "Gilet et roue de secours"
+   ],
+   "a": 0,
+   "e": "Les quatre sont obligatoires.",
+   "g": 0,
+   "refs": [],
+   "sources": [],
+   "status": "a_verifier",
+   "checked": "2026-12-11",
+   "code": "AR1975"
+  },
+  {
+   "id": "cond-9",
+   "theme": "cond",
+   "q": "Ta voiture tombe en panne sur l’autoroute. Avant de sortir…",
+   "o": [
+    "J’enfile le gilet fluorescent",
+    "Je place le triangle sans gilet",
+    "J’attends dans la voiture sur la bande"
+   ],
+   "a": 0,
+   "e": "Gilet d’abord, puis sortie côté glissière, passagers derrière la glissière.",
+   "g": 0,
+   "refs": [],
+   "sources": [],
+   "status": "a_verifier",
+   "checked": "2026-12-11",
+   "code": "AR1975"
+  },
+  {
+   "id": "cond-10",
+   "theme": "cond",
+   "q": "Passage à niveau : les feux rouges clignotent, les barrières ne bougent pas encore.",
+   "o": [
+    "Je m’arrête",
+    "Je passe vite avant les barrières",
+    "Je passe si je ne vois pas de train"
+   ],
+   "a": 0,
+   "e": "Feux rouges clignotants : arrêt. Passer est une infraction du 4e degré.",
+   "g": 1,
+   "refs": [
+    "art. 20.3",
+    "AR 2005, 4e degré, 4°"
+   ],
+   "sources": [
+    "AR2005"
+   ],
+   "status": "verifie",
+   "checked": "2026-12-11",
+   "code": "AR1975"
+  }
+ ]
+}

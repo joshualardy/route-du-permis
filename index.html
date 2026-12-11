@@ -33,32 +33,56 @@
 
 <section class="screen on" id="home">
  <header class="top"><div class="wrap">
-  <div class="toprow"><h1>Route du permis</h1><button class="iconbtn" id="setBtn">Réglages</button></div>
-  <p>Huit étapes de théorie, puis l’examen blanc. Réussis chaque défi pour avancer sur la route.</p>
+  <h1>Route du permis</h1>
   <div class="stats" id="stats"></div>
+  <div class="card reco" id="reco"></div>
   <div class="map" id="map"></div>
  </div></header>
  <div class="wrap band">
-  <div class="card" id="errCard"></div>
   <div class="card" id="examCard"></div>
   <p class="small">Questions rédigées pour cette application à partir du Code de la route belge en vigueur (arrêté royal du 1er décembre 1975). Elles ne viennent pas de la banque officielle des centres d’examen. Chaque réponse cite son article.</p>
  </div>
 </section>
 
+<section class="screen" id="module">
+ <div class="bar"><div class="wrap"><button class="btn alt" id="backBtn2" data-tab="home">Carte</button><span class="t" id="mTitle"></span></div></div>
+ <div class="wrap band">
+  <h2 class="q" id="mHead"></h2>
+  <p class="small" id="mSub"></p>
+  <div id="mBody"></div>
+ </div>
+</section>
+
 <section class="screen" id="lesson">
- <div class="bar"><div class="wrap"><button class="btn alt" data-home>Carte</button><span class="t" id="lTitle"></span></div></div>
- <div class="wrap">
+ <div class="bar"><div class="wrap"><button class="btn alt" id="backBtn">Module</button><span class="t" id="lTitle"></span></div></div>
+ <div class="wrap band">
   <h2 class="q" id="lHead"></h2>
   <p class="small" id="lSub"></p>
-  <ul class="rules" id="lRules"></ul>
-  <div class="next"><button class="btn" id="lGo">Commencer le défi</button></div>
+  <nav class="toc scroll" id="toc" aria-label="Sommaire"></nav>
+  <div id="lBody" class="lesson"></div>
+  <div class="next"><button class="btn" id="lGo"></button></div>
  </div>
+</section>
+
+<section class="screen" id="library">
+ <div class="bar"><div class="wrap"><span class="t">Cours</span></div></div>
+ <div class="wrap band">
+  <div class="field"><label for="libSearch">Chercher une règle, une définition, un panneau</label><input id="libSearch" type="search" placeholder="priorité, zone bleue, C35…" autocomplete="off"></div>
+  <div id="libResults"></div>
+  <div id="libList"></div>
+ </div>
+</section>
+
+<section class="screen" id="dash">
+ <div class="bar"><div class="wrap"><span class="t">Tableau de bord</span></div></div>
+ <div class="wrap band" id="dBody"></div>
 </section>
 
 <section class="screen" id="play">
  <div class="bar"><div class="wrap"><button class="btn alt" id="quit">Quitter</button><span class="t" id="pTitle"></span><span class="n" id="pNum"></span></div>
-  <div class="prog"><i id="pBar"></i></div><div class="timer hidden" id="tWrap" role="timer" aria-label="Temps restant"><i id="tBar"></i></div></div>
+  <div class="prog"><i id="pBar"></i></div><div class="timer hidden" id="tWrap"><i id="tBar"></i><span id="tLeft" class="tleft" role="timer" aria-live="off"></span></div></div>
  <div class="wrap">
+  <div id="pFig"></div>
   <div class="q" id="pQ"></div>
   <div class="opts" id="pOpts"></div>
   <div id="pFb" aria-live="polite"></div>
@@ -71,16 +95,23 @@
 </section>
 
 <section class="screen set" id="settings">
- <div class="bar"><div class="wrap"><button class="btn alt" data-home>Carte</button><span class="t">Réglages</span></div></div>
+ <div class="bar"><div class="wrap"><span class="t">Réglages</span></div></div>
  <div class="wrap band">
   <h2>Compte et synchronisation</h2>
   <div id="syncBox"></div>
+
+  <h2>Préférences</h2>
+  <div class="card">
+   <div class="field"><label for="regSel">Ta Région de référence</label><select id="regSel"><option value="BXL">Bruxelles-Capitale</option><option value="WAL">Wallonie</option><option value="VLA">Flandre</option></select></div>
+   <p class="small">Elle met en avant les vitesses de ta Région dans les cours. L’examen blanc suit toujours les modalités de Bruxelles, où tu passes l’examen.</p>
+   <div class="field"><label for="goalSel">Objectif quotidien</label><select id="goalSel"><option value="10">10 questions</option><option value="20">20 questions</option><option value="40">40 questions</option></select></div>
+  </div>
 
   <h2>Installer sur ton téléphone</h2>
   <div class="card">
    <h3>iPhone (Safari)</h3>
    <ol class="steps"><li>Ouvre l’adresse de l’application dans Safari.</li><li>Touche le bouton Partager, le carré avec une flèche vers le haut.</li><li>Choisis « Sur l’écran d’accueil », puis « Ajouter ».</li><li>Ouvre l’application depuis sa nouvelle icône.</li></ol>
-   <p>Installe-la avant de commencer à réviser : sur iPhone, ce qui est fait dans Safari ne passe pas dans l’application installée. Avec un compte, la synchronisation règle ce problème.</p>
+   <p>Sur iPhone, ce qui est fait dans Safari ne passe pas dans l’application installée. Connecte-toi à ton compte dans l’application pour retrouver ta progression.</p>
   </div>
   <div class="card">
    <h3>Android (Chrome)</h3>
@@ -90,7 +121,7 @@
 
   <h2>Sauvegarde</h2>
   <div class="card">
-   <p>Ta progression est enregistrée sur cet appareil et reste là quand tu fermes l’application. Exporte un fichier de secours de temps en temps, surtout sans compte.</p>
+   <p>Ta progression est enregistrée sur cet appareil et reste là quand tu fermes l’application. Exporte un fichier de secours de temps en temps.</p>
    <div class="row"><button class="btn" id="expBtn">Exporter ma progression</button><label class="btn alt" for="impFile">Importer un fichier</label><input type="file" id="impFile" accept="application/json,.json" class="hidden"></div>
    <p class="msg" id="bkMsg" aria-live="polite"></p>
   </div>
@@ -98,11 +129,18 @@
   <h2>À propos</h2>
   <div class="card">
    <p id="about"></p>
-   <p>Hors connexion, tout fonctionne : leçons, défis, examens et sauvegarde. Une connexion sert seulement à la synchronisation et aux mises à jour.</p>
+   <p>Hors connexion, tout fonctionne : cours, défis, examens et sauvegarde. Une connexion sert seulement à la synchronisation et aux mises à jour.</p>
    <button class="linkb" id="resetBtn">Remettre la progression à zéro</button>
   </div>
  </div>
 </section>
+
+<nav class="tabbar" id="tabbar" aria-label="Navigation">
+ <button class="tab on" data-tab="home"><span class="ti ti-map"></span>Parcours</button>
+ <button class="tab" data-tab="library"><span class="ti ti-book"></span>Cours</button>
+ <button class="tab" data-tab="dash"><span class="ti ti-chart"></span>Progrès</button>
+ <button class="tab" data-tab="settings"><span class="ti ti-gear"></span>Réglages</button>
+</nav>
 
 <div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="mT"><div class="card"><h3 id="mT"></h3><p id="mP"></p><div class="next"><button class="btn red" id="mYes"></button><button class="btn alt" id="mNo">Annuler</button></div></div></div>
 <div class="toast hidden" id="toast" role="status"><span id="toastTx"></span><button class="btn hidden" id="toastBtn"></button></div>
