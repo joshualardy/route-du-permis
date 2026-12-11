@@ -174,7 +174,7 @@ function openChapter(id, anchor) {
   $("#lTitle").textContent = `${m.n}.${k + 1} ${m.name}`; $("#lHead").textContent = c.title;
   $("#lSub").textContent = c.status === "provisoire" ? "Version courte, en attente de réécriture complète. Les règles affichées sont vérifiées." : `Vérifié le ${c.checked} sur le Code de la route en vigueur.`;
   $("#toc").innerHTML = c.sections.length > 3 ? c.sections.map((s, i) => `<a href="#s-${i}" data-sec="${i}">${esc(s.title)}</a>`).join("") : "";
-  $("#lBody").innerHTML = c.sections.map((s, i) => `<section class="lsec" id="s-${i}"><h3>${esc(s.title)}</h3>${s.blocks.map(block).join("")}</section>`).join("") + (c.mod === "m1" && c.id === "m1c3" || c.id === "m4c0" ? `<section class="lsec"><h3>Vitesses par défaut selon ta Région</h3>${regionTable()}</section>` : "") + '<div id="readEnd"></div>';
+  $("#lBody").innerHTML = c.sections.map((s, i) => `<section class="lsec" id="s-${i}"><h3>${esc(s.title)}</h3>${s.blocks.map(block).join("")}</section>`).join("") + (c.id === "m1c3" ? `<section class="lsec"><h3>Vitesses par défaut selon ta Région</h3>${regionTable()}</section>` : "") + '<div id="readEnd"></div>';
   const n = qsOfCh(id).length;
   $("#lGo").textContent = n ? `Vérifier ma compréhension (${Math.min(n, 8)} questions)` : "Retour au module";
   $("#lGo").dataset.act = n ? "practice" : "backmod";
@@ -210,7 +210,7 @@ function renderSearch(v) {
   if (!v.trim()) { box.innerHTML = ""; $("#libList").classList.remove("hidden"); return; }
   $("#libList").classList.add("hidden");
   const r = search(v);
-  box.innerHTML = r.length ? r.map(e => `<button class="res" data-ch="${e.ch}" ${e.sec !== null ? `data-sec="${e.sec}"` : ""}>${e.sign ? `<span class="resimg">${signSVG(e.sign)}</span>` : ""}<span><strong>${esc(e.title)}</strong><span class="small">${esc(e.txt.slice(0, 140))}${e.txt.length > 140 ? "…" : ""}</span></span></button>`).join("") : `<p class="small">Aucun résultat. Essaie un autre mot, par exemple « priorité », « C35 » ou « zone bleue ».</p>`;
+  box.innerHTML = r.length ? r.map(e => `<button class="hit" data-ch="${e.ch}" ${e.sec !== null ? `data-sec="${e.sec}"` : ""}>${e.sign ? `<span class="resimg">${signSVG(e.sign)}</span>` : ""}<span><strong>${esc(e.title)}</strong><span class="small">${esc(e.txt.slice(0, 140))}${e.txt.length > 140 ? "…" : ""}</span></span></button>`).join("") : `<p class="small">Aucun résultat. Essaie un autre mot, par exemple « priorité », « C35 » ou « zone bleue ».</p>`;
 }
 
 /* ---------- questions ---------- */
@@ -300,7 +300,7 @@ function finish() {
 }
 
 /* ---------- composition des séances ---------- */
-const QUOTA = { m1: 3, m2: 14, m3: 10, m4: 5, m5: 4, m6: 3, m7: 3, m8: 3, m9: 2, m10: 2, m11: 0, m12: 0, m13: 0 };
+const QUOTA = { m1: 3, m2: 13, m3: 10, m4: 5, m5: 4, m6: 3, m7: 3, m8: 3, m9: 2, m10: 2, m11: 1, m12: 1, m13: 0 };
 function stratified(total, pool, signMax) {
   const out = [], used = new Set();
   const byMod = {}; pool.forEach(q => (byMod[q.mod] = byMod[q.mod] || []).push(q));
@@ -468,7 +468,8 @@ if ("serviceWorker" in navigator) {
       const offer = w => toast("Nouvelle version disponible.", "Mettre à jour", () => w.postMessage("skipWaiting"));
       if (reg.waiting && navigator.serviceWorker.controller) offer(reg.waiting);
       reg.addEventListener("updatefound", () => { const w = reg.installing; w && w.addEventListener("statechange", () => { if (w.state === "installed" && navigator.serviceWorker.controller) offer(w); }); });
-      let reloaded = false; navigator.serviceWorker.addEventListener("controllerchange", () => { if (reloaded) return; reloaded = true; location.reload(); });
+      const hadController = !!navigator.serviceWorker.controller; let reloaded = false;
+      navigator.serviceWorker.addEventListener("controllerchange", () => { if (reloaded || !hadController) return; reloaded = true; location.reload(); });
       setInterval(() => reg.update().catch(() => { }), 3600e3);
     } catch (e) { }
   });

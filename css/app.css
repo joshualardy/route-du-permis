@@ -184,8 +184,8 @@ body{padding-bottom:calc(70px + var(--sb))}
 .libmod summary::-webkit-details-marker{display:none}
 .libmod summary>span:last-child{display:flex;flex-direction:column}
 .libmod .chrow{padding-left:18px}
-.res{display:flex;gap:12px;align-items:flex-start;width:100%;text-align:left;padding:12px 4px;border:0;border-bottom:1px solid var(--line);background:none}
-.res>span:last-child{display:flex;flex-direction:column}
+.hit{display:flex;gap:12px;align-items:flex-start;width:100%;text-align:left;padding:12px 4px;border:0;border-bottom:1px solid var(--line);background:none}
+.hit>span:last-child{display:flex;flex-direction:column}
 .resimg svg,.recsign svg{width:44px;height:44px}
 .recsign{float:right;margin-left:8px}
 select{min-height:48px;padding:10px 12px;border-radius:10px;border:2px solid var(--line);background:var(--bg);font-size:16px;width:100%}

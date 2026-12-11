@@ -1,5 +1,15 @@
 # Historique
 
+## 3.2.0 (2026-12-11) : lot C
+
+- Modules 8 à 13 rédigés : usagers vulnérables, alcool et drogues, véhicule et documents, accidents, infractions et sanctions, conduite défensive. Plus aucun chapitre provisoire : 65 chapitres.
+- Sanctions d’après la loi du 16 mars 1968 (amendes par degré, alcool, drogues, délit de fuite, retrait immédiat, déchéance, récidive).
+- Équipement et documents obligatoires d’après la police fédérale ; la question sur l’équipement est réactivée.
+- Explication des mauvaises réponses ajoutée aux 80 questions d’origine : toutes les questions en ont une.
+- 519 questions, dont 508 vérifiées, 10 conseils hors examen, 1 en attente (insertion sur autoroute).
+- Examen blanc : quotas par module étendus aux 13 modules.
+- Correctifs : plus de rechargement automatique à la première ouverture ; mise en page de l’écran de résultats.
+
 ## 3.1.0 (2026-12-11) : lot B
 
 - Modules 4 (Vitesse), 5 (Position et manœuvres), 6 (Arrêt et stationnement) et 7 (Autoroutes et routes particulières) rédigés en entier : 18 chapitres sourcés.
