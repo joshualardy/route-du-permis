@@ -17,6 +17,7 @@ chapter("m7c1", "Rouler sur l’autoroute", [
 chapter("m7c2", "Bande d’arrêt d’urgence, couloir de secours et embouteillages", [
  S("rule", p("Circuler sur la bande d’arrêt d’urgence est interdit. Seuls peuvent l’utiliser : les véhicules prioritaires en mission urgente, les personnes et services requis pour un incident quand la circulation est très ralentie ou arrêtée, et les dépanneuses qui s’y rendent.", "art. 9.7"),
    p("Dans une file à l’arrêt ou presque, les conducteurs forment un couloir de secours. Sur deux bandes : la bande de gauche serre à gauche, celle de droite serre à droite. Sur plus de deux bandes : la bande de gauche serre à gauche, toutes les autres serrent à droite.", "art. 9.8")),
+ S("how", SC({"type": "corridor"}, "Le couloir de secours (en jaune) passe entre la bande de gauche et toutes les autres."), title="En image"),
  S("how", {"t": "table", "head": ["Nombre de bandes", "Où se forme le couloir"], "rows": [["2", "Entre la bande de gauche et celle de droite"], ["3 ou plus", "Entre la bande la plus à gauche et les autres"]], "refs": ["art. 9.8"]},
    p("Les feux de détresse peuvent servir à signaler un accident imminent, par exemple à l’approche brutale d’une file arrêtée.", "art. 32bis")),
  S("sanc", p("Circuler sur la bande d’arrêt d’urgence sans y être autorisé : 3e degré.", "AR 2005, 3e degré, 3°/1")),

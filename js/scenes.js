@@ -1,5 +1,6 @@
 // Schémas de carrefours vus du dessus. Circulation à droite. Ta voiture est rouge et arrive toujours du bas.
 import { signSVG } from "./signs.js";
+import { DIAGRAMS } from "./diagrams.js";
 
 const ROT = { s: 0, w: 1, n: 2, e: 3 };
 const rot = (x, y, k) => { for (let i = 0; i < k; i++) { const nx = 100 - (y - 100), ny = 100 + (x - 100); x = nx; y = ny; } return [x, y]; };
@@ -37,6 +38,7 @@ function signAt(arm, code) {
 }
 
 export function sceneSVG(sc, desc) {
+  if (DIAGRAMS[sc.type]) return DIAGRAMS[sc.type](sc);
   const defs = `<defs><marker id="ahr" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#d7262e"/></marker><marker id="ahb" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1f4e9c"/></marker></defs>`;
   let ground = `<rect width="200" height="200" fill="#9cc58a"/>`;
   if (sc.type === "round") {

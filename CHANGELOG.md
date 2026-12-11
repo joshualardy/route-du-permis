@@ -1,5 +1,12 @@
 # Historique
 
+## 3.4.0 (2026-12-11) : Régions, schémas, panneaux
+
+- Vitesses des trois Régions dans le cours (Bruxelles, Wallonie, Flandre) avec un tableau comparatif, les limites par type de véhicule et un moyen de retenir. Douze nouvelles questions sur les vitesses régionales, posées quelle que soit ta Région.
+- Schémas dessinés dans les cours : zones de stationnement interdites, dépassement d’un cycliste, sommet de côte, distance d’arrêt, lignes au sol, couloir de secours.
+- Cinq questions sur schéma : voiture bien stationnée, lignes continue, discontinue et mixte, dépassement avant un sommet de côte.
+- Panneau A21 redessiné avec le passage pour piétons.
+
 ## 3.3.0 (2026-12-11) : lot D
 
 - Rappels de révision : notification quotidienne à l’heure choisie si l’objectif du jour n’est pas atteint (tâche planifiée Cloudflare, Web Push chiffré, abonnements dans Supabase avec RLS).

@@ -205,3 +205,4 @@ select{min-height:48px;padding:10px 12px;border-radius:10px;border:2px solid var
 .scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%}
 .toc{flex-wrap:nowrap}
 .toast{bottom:calc(84px + var(--sb))}
+.scenefig svg.wide,.qscene svg.wide{max-width:520px}

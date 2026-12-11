@@ -100,7 +100,7 @@ const D = {
   A3: () => tri(P.slopeDown()), A5: () => tri(P.slopeUp()),
   A7a: () => tri(P.narrow("b")), A7b: () => tri(P.narrow("l")), A7c: () => tri(P.narrow("r")),
   A9: () => tri(P.bridge()), A11: () => tri(P.quay()), A13: () => tri(P.bump()), A14: () => tri(P.bumps()),
-  A15: () => tri(P.slip()), A17: () => tri(P.gravel()), A19: () => tri(P.rocks()), A21: () => tri(P.ped()),
+  A15: () => tri(P.slip()), A17: () => tri(P.gravel()), A19: () => tri(P.rocks()), A21: () => tri(`<g transform="translate(50 44) scale(.78) translate(-52 -50)">${P.ped()}</g><g fill="${K}">${[0,1,2,3,4].map(i => `<rect x="${22 + i * 12}" y="76" width="8" height="8"/>`).join("")}</g>`),
   A23: () => tri(P.kids()), A25: () => tri(P.bike()), A27: () => tri(P.deer()), A29: () => tri(P.cow()),
   A31: () => tri(P.worker()), A33: () => tri(P.lights(), .62), A35: () => tri(P.plane()), A37: () => tri(P.wind()),
   A39: () => tri(P.twoWay()), A41: () => tri(P.gate()), A43: () => tri(P.train()),
