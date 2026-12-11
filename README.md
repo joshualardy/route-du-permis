@@ -35,7 +35,7 @@ Ne jamais changer l'identifiant d'une question existante : la progression y est 
 
 ## Revenir en arrière
 
-Cloudflare : Workers & Pages > route-du-permis > Deployments > sur une version précédente, « Rollback to this deployment ».
+Cloudflare : Workers & Pages > route-du-permis > Deployments > sur une version précédente, « Rollback ». Adresse : https://route-du-permis.joshua-lardy.workers.dev
 Ou `git revert` du commit fautif, puis push.
 
 ## Ce qui ne doit jamais être dans le dépôt

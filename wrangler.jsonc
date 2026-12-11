@@ -1,0 +1,9 @@
+// Configuration Cloudflare Workers (site statique, aucun code serveur).
+{
+  "name": "route-du-permis",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./",
+    "not_found_handling": "404-page"
+  }
+}
