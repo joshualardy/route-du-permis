@@ -1,5 +1,13 @@
 # Historique
 
+## 3.1.0 (2026-12-11) : lot B
+
+- Modules 4 (Vitesse), 5 (Position et manœuvres), 6 (Arrêt et stationnement) et 7 (Autoroutes et routes particulières) rédigés en entier : 18 chapitres sourcés.
+- Vitesses par Région d’après l’art. 11 (dont 70 km/h sur chaussée à voie centrale en Wallonie, 90 km/h sur C43 en Flandre).
+- Liste complète des interdictions d’arrêt et de stationnement (art. 24 et 25), zone bleue, stationnement payant, alterné, durées maximales.
+- Couloir de secours (art. 9.8), bande d’arrêt d’urgence (art. 9.7), passages à niveau (art. 20), panne (art. 51 : triangle, gilet sur autoroute).
+- 61 nouvelles questions vérifiées. La question du gilet sur autoroute est réactivée (art. 51.4).
+
 ## 3.0.0 (2026-12-11) : lot A
 
 Contenu

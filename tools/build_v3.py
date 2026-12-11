@@ -4,17 +4,13 @@ import json, pathlib, random, sys
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "tools/content"))
 from lib import CHECKED, S, p, chapter
-import m1, m2, m3
+import m1, m2, m3, m4, m5, m6, m7
 
 old_q = json.loads((ROOT / "tools/legacy_questions.json").read_text())["questions"]
 old_t = {t["id"]: t for t in json.loads((ROOT / "tools/legacy_themes.json").read_text())["themes"]}
 
 # Modules 4 à 13 : en attente de réécriture. Chapitre provisoire construit à partir des anciennes règles vérifiées.
 LATER = [
- ("m4", "Vitesse", "Limites par Région et par route, adaptation, distances.", ["vit"]),
- ("m5", "Position et manœuvres", "Dépassement, croisement, changement de direction.", ["dep"]),
- ("m6", "Arrêt et stationnement", "Où et comment s’arrêter ou se garer.", ["stat"]),
- ("m7", "Autoroutes et routes particulières", "Autoroute, tunnels, travaux, passages à niveau.", ["auto"]),
  ("m8", "Usagers vulnérables", "Piétons, cyclistes, enfants, transports en commun.", ["vul"]),
  ("m9", "Alcool, drogues et comportement", "État du conducteur, distraction, fatigue.", []),
  ("m10", "Sécurité du véhicule et documents", "Ceinture, éclairage, équipement, papiers.", []),
@@ -25,6 +21,10 @@ LATER = [
 THEME_TO = {"vit": "m4", "dep": "m5", "stat": "m6", "auto": "m7", "vul": "m8"}
 COND_TO = {"cond-1": "m9", "cond-2": "m9", "cond-4": "m9", "cond-3": "m10", "cond-5": "m10", "cond-6": "m10", "cond-8": "m10", "cond-9": "m10", "cond-7": "m13", "cond-10": "m7"}
 LEG_CH = {"sig-1": "m2c1", "sig-2": "m2c1", "sig-3": "m2c1", "sig-4": "m2c2", "sig-5": "m2c3", "sig-6": "m2c3", "sig-7": "m2c3", "sig-8": "m2c11", "sig-9": "m2c11", "sig-10": "m2c3",
+          "vit-1": "m4c1", "vit-2": "m4c1", "vit-3": "m4c1", "vit-4": "m4c1", "vit-5": "m4c1", "vit-6": "m4c1", "vit-7": "m4c2", "vit-8": "m4c1", "vit-9": "m4c1", "vit-10": "m4c3",
+          **{f"dep-{i}": "m5c3" for i in range(1, 11)},
+          "stat-1": "m6c1", "stat-2": "m6c1", "stat-3": "m6c1", "stat-4": "m6c2", "stat-5": "m6c2", "stat-6": "m6c3", "stat-7": "m6c2", "stat-8": "m6c3", "stat-9": "m6c2", "stat-10": "m6c1",
+          "auto-1": "m7c1", "auto-2": "m7c1", "auto-3": "m7c2", "auto-4": "m7c6", "auto-5": "m7c1", "auto-6": "m7c1", "auto-7": "m7c1", "auto-8": "m7c1", "auto-9": "m7c1", "auto-10": "m7c2", "cond-10": "m7c4", "cond-9": "m7c6",
           "prio-1": "m3c1", "prio-2": "m3c2", "prio-3": "m3c2", "prio-4": "m3c4", "prio-5": "m3c6", "prio-6": "m3c6", "prio-7": "m3c5", "prio-8": "m3c8", "prio-9": "m3c5", "prio-10": "m3c2"}
 
 def provisional(mid, themes, extra_rules):
@@ -40,22 +40,24 @@ def provisional(mid, themes, extra_rules):
 COND_RULES = {r["id"]: r for r in old_t["cond"]["rules"]}
 def cr(i):
     r = COND_RULES[f"cond-r{i}"]; b = p(r["text"], *r["refs"]); b["status"] = r["status"]; return b
-EXTRA = {"m9": [cr(1), cr(2)], "m10": [cr(3), cr(4), cr(5)], "m7": [cr(6)], "m13": [cr(7)]}
+EXTRA = {"m9": [cr(1), cr(2)], "m10": [cr(3), cr(4), cr(5)], "m13": [cr(7)]}
 
-modules = [{**m.MODULE, "chapters": m.CH} for m in (m1, m2, m3)]
+modules = [{**m.MODULE, "chapters": m.CH} for m in (m1, m2, m3, m4, m5, m6, m7)]
 for i, (mid, name, sub, th) in enumerate(LATER):
-    modules.append({"id": mid, "n": 4 + i, "name": name, "sub": sub, "chapters": provisional(mid, th, EXTRA.get(mid, []))})
+    modules.append({"id": mid, "n": 8 + i, "name": name, "sub": sub, "chapters": provisional(mid, th, EXTRA.get(mid, []))})
 
 # Questions écrites à la main
-qs = m1.QS + m2.QS + m3.QS
+qs = m1.QS + m2.QS + m3.QS + m4.QS + m5.QS + m6.QS + m7.QS
 
 # Anciennes questions, reclassées (identifiants inchangés pour garder la progression)
 for q in old_q:
     th = q["theme"]
-    if th in ("sig", "prio"): ch = LEG_CH[q["id"]]
+    if q["id"] in LEG_CH: ch = LEG_CH[q["id"]]
     elif th == "cond": ch = COND_TO[q["id"]] + "c0"
     else: ch = THEME_TO[th] + "c0"
-    n = dict(q); n.pop("theme"); n["ch"] = ch; n["mod"] = ch.split("c")[0]; n["type"] = "qcm"; n.setdefault("eo", []); n["lvl"] = 1
+    n = dict(q); n.pop("theme")
+    if q["id"] == "cond-9": n.update(status="verifie", refs=["art. 51.4"], sources=["AR1975"])
+    n["ch"] = ch; n["mod"] = ch.split("c")[0]; n["type"] = "qcm"; n.setdefault("eo", []); n["lvl"] = 1
     qs.append(n)
 
 # Questions générées à partir du catalogue de panneaux
