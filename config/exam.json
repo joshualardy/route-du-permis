@@ -1,0 +1,12 @@
+{
+ "region": "BXL",
+ "source": "https://be.brussels/fr/transport-mobilite/permis-de-conduire-et-immatriculation/obtenir-son-permis/formation-la-conduite-et-examens-pour-le-permis-de-conduire-b",
+ "checked": "2026-12-11",
+ "questions": 50,
+ "secondsPerQuestion": 15,
+ "maxPoints": 50,
+ "passMark": 41,
+ "penaltySimple": 1,
+ "penaltyGrave": 5,
+ "maxGraves": 1
+}

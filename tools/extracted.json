@@ -1,0 +1,1080 @@
+{
+ "THEMES": [
+  {
+   "id": "sig",
+   "name": "Signalisation",
+   "sub": "Formes des panneaux, feux et marquages.",
+   "rules": [
+    "Triangle à bord rouge : danger. Rond à bord rouge : interdiction. Rond bleu : obligation. Carré ou rectangle bleu : indication.",
+    "Hiérarchie : les injonctions d’un agent passent avant les feux, les feux avant les panneaux, les panneaux avant les marquages, et le tout avant les règles générales.",
+    "Feu orange fixe : tu t’arrêtes. Seule exception, tu es si près que tu ne pourrais plus t’arrêter en sécurité.",
+    "Feu orange clignotant : tu passes prudemment et les règles de priorité s’appliquent (panneaux ou priorité de droite).",
+    "Feu rouge : arrêt, même pour tourner à droite. Une flèche verte allumée à côté permet d’aller dans sa direction en laissant passer les usagers qui traversent.",
+    "Ligne blanche continue : interdit de la franchir ou de rouler dessus. Ligne discontinue : franchissable.",
+    "Ligne jaune discontinue le long du trottoir ou du bord : stationnement interdit."
+   ]
+  },
+  {
+   "id": "prio",
+   "name": "Priorités",
+   "sub": "Qui passe en premier au carrefour.",
+   "rules": [
+    "Sans signalisation, priorité de droite : tu cèdes le passage à qui vient de ta droite.",
+    "Losange jaune : tu es sur une route prioritaire, jusqu’au losange barré.",
+    "Triangle pointe en bas et STOP : tu cèdes le passage à tous les usagers de la route que tu rejoins. Au STOP, l’arrêt complet est obligatoire.",
+    "À un carrefour sans signalisation, le tram a la priorité, même s’il vient de ta gauche.",
+    "Rond-point signalé avec un triangle « céder le passage » à l’entrée : ceux qui tournent déjà dedans ont la priorité.",
+    "Véhicule avec feux bleus et sirène : tu lui libères le passage, au besoin en t’arrêtant.",
+    "Tu cèdes à tout le monde quand tu sors d’un parking, d’une propriété, d’un chemin de terre, ou quand tu fais une manœuvre (marche arrière, demi-tour).",
+    "Pour tourner à gauche, tu laisses passer ceux qui arrivent en face."
+   ]
+  },
+  {
+   "id": "vit",
+   "name": "Vitesses",
+   "sub": "Les chiffres à connaître par cœur. Toute erreur de vitesse est une faute grave.",
+   "rules": [
+    "Agglomération : 30 km/h à Bruxelles, 50 km/h en Wallonie et en Flandre.",
+    "Hors agglomération : 90 km/h en Wallonie, 70 km/h en Flandre et à Bruxelles.",
+    "Autoroute : 120 km/h maximum et 70 km/h minimum.",
+    "Route à 2 × 2 bandes séparées par une berme centrale : 120 km/h. Séparées par un simple marquage : limite régionale ordinaire.",
+    "Zone 30 : 30 km/h. Zone résidentielle ou zone de rencontre : 20 km/h.",
+    "La limite n’est jamais un objectif : par brouillard, pluie ou trafic dense, tu adaptes ta vitesse."
+   ]
+  },
+  {
+   "id": "dep",
+   "name": "Dépassement",
+   "sub": "Où, comment et quand c’est interdit.",
+   "rules": [
+    "On dépasse par la gauche.",
+    "Exceptions : on dépasse par la droite un véhicule qui a indiqué qu’il tourne à gauche et s’est placé à gauche, et un tram qui roule au milieu de la chaussée.",
+    "Interdit dans un virage ou au sommet d’une côte sans visibilité suffisante : faute très grave.",
+    "Interdit de franchir une ligne blanche continue pour dépasser, et interdit là où le panneau d’interdiction de dépasser est placé.",
+    "Cycliste : au moins 1 m d’écart en agglomération, 1,5 m hors agglomération.",
+    "Avant : rétroviseurs, angle mort, clignotant. Après : retour à droite dès que possible sans gêner.",
+    "Quand on te dépasse : tu restes à droite et tu n’accélères pas."
+   ]
+  },
+  {
+   "id": "stat",
+   "name": "Arrêt et stationnement",
+   "sub": "Où laisser la voiture sans gêner personne.",
+   "rules": [
+    "Arrêt : le temps de faire monter ou descendre quelqu’un ou de charger. Au-delà, c’est du stationnement.",
+    "On se range à droite dans le sens de la marche. Dans une rue à sens unique, les deux côtés sont possibles.",
+    "Arrêt et stationnement interdits sur un passage pour piétons et à moins de 5 m avant, et à moins de 5 m d’un carrefour.",
+    "Interdits aussi sur une piste cyclable, et le stationnement devant l’entrée d’un garage.",
+    "Zone bleue : disque de stationnement obligatoire, 2 heures maximum.",
+    "Places pour personnes handicapées : uniquement avec la carte spéciale.",
+    "En quittant ta place, tu cèdes le passage à tout le monde."
+   ]
+  },
+  {
+   "id": "auto",
+   "name": "Autoroute",
+   "sub": "S’insérer, rouler, gérer une panne.",
+   "rules": [
+    "À l’insertion, tu cèdes le passage à ceux qui roulent déjà sur l’autoroute. La bande d’accélération sert à prendre leur vitesse.",
+    "Marche arrière, demi-tour et contresens sont interdits : faute très grave. Sortie ratée, tu continues jusqu’à la suivante.",
+    "Bande d’arrêt d’urgence : seulement en cas de nécessité, une panne par exemple.",
+    "Tu roules à droite. Après un dépassement, tu reviens à droite.",
+    "Interdits sur autoroute : piétons, cyclistes, cyclomoteurs.",
+    "Panne : gilet fluorescent avant de sortir, triangle à au moins 100 m, passagers derrière la glissière.",
+    "Distance de sécurité : au moins 2 secondes avec la voiture devant."
+   ]
+  },
+  {
+   "id": "vul",
+   "name": "Usagers vulnérables",
+   "sub": "Piétons, cyclistes, enfants, transports en commun.",
+   "rules": [
+    "Piéton engagé ou sur le point de s’engager sur un passage : tu le laisses traverser. Faute grave sinon.",
+    "Rue cyclable : 30 km/h maximum, et les voitures ne peuvent pas dépasser les cyclistes.",
+    "Zone de rencontre : 20 km/h, les piétons peuvent utiliser toute la largeur de la voie.",
+    "En agglomération, un bus qui signale qu’il quitte son arrêt : tu le laisses partir.",
+    "Tram à l’arrêt sans refuge pour les voyageurs : tu t’arrêtes et tu les laisses monter et descendre.",
+    "Sas vélo devant un feu : les voitures s’arrêtent avant la première ligne.",
+    "Enfant de moins de 1,35 m : dispositif de retenue adapté obligatoire."
+   ]
+  },
+  {
+   "id": "cond",
+   "name": "Le conducteur",
+   "sub": "Alcool, GSM, éclairage, équipement.",
+   "rules": [
+    "Alcool : 0,5 g/l de sang maximum (0,22 mg/l d’air expiré). 0,2 g/l pour les conducteurs professionnels.",
+    "GSM tenu en main : interdit dès que le moteur tourne, même arrêté à un feu.",
+    "Ceinture obligatoire pour tous, à l’avant comme à l’arrière.",
+    "Long trajet : une pause toutes les 2 heures environ.",
+    "Feux de route : tu passes en feux de croisement quand tu croises ou suis quelqu’un.",
+    "Feux de brouillard arrière : seulement quand la visibilité tombe sous 100 m (brouillard, neige, forte pluie).",
+    "Sous la pluie, la distance de freinage peut doubler.",
+    "Équipement obligatoire : triangle, gilet fluorescent, extincteur, trousse de secours.",
+    "Passage à niveau : feux rouges clignotants ou barrières qui bougent, tu t’arrêtes. Faute très grave sinon."
+   ]
+  }
+ ],
+ "RAW": [
+  [
+   "sig",
+   "Que signifie un panneau rond à bord rouge ?",
+   [
+    "Une interdiction",
+    "Un danger",
+    "Une obligation"
+   ],
+   0,
+   "Rond à bord rouge, c’est toujours une interdiction. Le danger est un triangle, l’obligation un rond bleu.",
+   0
+  ],
+  [
+   "sig",
+   "Un panneau rond à fond bleu indique…",
+   [
+    "Une obligation",
+    "Une information",
+    "Une fin d’interdiction"
+   ],
+   0,
+   "Le rond bleu impose quelque chose : sens obligatoire, piste cyclable obligatoire, etc.",
+   0
+  ],
+  [
+   "sig",
+   "Un panneau triangulaire pointe vers le haut, à bord rouge, annonce…",
+   [
+    "Un danger",
+    "Une interdiction",
+    "Une route prioritaire"
+   ],
+   0,
+   "Le triangle pointe en haut annonce un danger. Le triangle pointe en bas veut dire « céder le passage ».",
+   0
+  ],
+  [
+   "sig",
+   "Le feu est rouge, mais un agent te fait signe de passer. Que fais-tu ?",
+   [
+    "Je passe",
+    "J’attends le feu vert",
+    "Je klaxonne pour qu’il confirme"
+   ],
+   0,
+   "Les injonctions d’un agent priment sur les feux.",
+   0
+  ],
+  [
+   "sig",
+   "Tu roules à 50 km/h. Le feu passe à l’orange fixe alors que tu es encore à 50 m. Que fais-tu ?",
+   [
+    "Je m’arrête",
+    "J’accélère pour passer",
+    "Je passe à vitesse constante"
+   ],
+   0,
+   "À 50 m, tu as la place de freiner. L’orange fixe impose l’arrêt sauf si tu es trop près pour t’arrêter en sécurité.",
+   0
+  ],
+  [
+   "sig",
+   "Feu rouge, tu veux tourner à droite et personne ne vient. Que fais-tu ?",
+   [
+    "J’attends le vert",
+    "Je tourne prudemment",
+    "Je tourne si aucun piéton ne traverse"
+   ],
+   0,
+   "Le rouge à droite n’existe pas pour les voitures en Belgique. Seule une flèche verte allumée t’autorise. Brûler un feu rouge est une faute grave.",
+   1
+  ],
+  [
+   "sig",
+   "Le feu orange clignote à un carrefour. Ça veut dire…",
+   [
+    "Je passe prudemment en respectant les règles de priorité",
+    "J’ai la priorité",
+    "Je dois m’arrêter"
+   ],
+   0,
+   "Orange clignotant : le feu ne règle plus le carrefour. Panneaux ou priorité de droite s’appliquent.",
+   0
+  ],
+  [
+   "sig",
+   "Ligne blanche continue au milieu, un tracteur lent devant toi. Peux-tu le dépasser ?",
+   [
+    "Non, je reste derrière",
+    "Oui, s’il roule très lentement",
+    "Oui, si personne n’arrive en face"
+   ],
+   0,
+   "Interdit de franchir une ligne continue, quel que soit le véhicule devant. C’est une faute grave.",
+   1
+  ],
+  [
+   "sig",
+   "Une ligne jaune discontinue est tracée le long du trottoir. Elle signifie…",
+   [
+    "Stationnement interdit",
+    "Zone de livraison",
+    "Stationnement payant"
+   ],
+   0,
+   "La ligne jaune discontinue interdit le stationnement le long de ce bord.",
+   0
+  ],
+  [
+   "sig",
+   "Feu rouge, avec une flèche verte allumée vers la droite. Tu veux tourner à droite.",
+   [
+    "Je peux tourner en laissant passer piétons et cyclistes qui traversent",
+    "J’attends que le feu rouge passe au vert",
+    "Je tourne, j’ai la priorité sur tout le monde"
+   ],
+   0,
+   "La flèche verte t’autorise dans sa direction, mais tu dois laisser passer les usagers qui traversent régulièrement.",
+   0
+  ],
+  [
+   "prio",
+   "Carrefour sans aucun panneau. Une voiture arrive de ta droite.",
+   [
+    "Je la laisse passer",
+    "Je passe, je roule plus vite",
+    "Celui qui arrive en premier passe"
+   ],
+   0,
+   "Sans signalisation, c’est la priorité de droite.",
+   0
+  ],
+  [
+   "prio",
+   "Tu roules sous un losange jaune. Au carrefour suivant, une voiture arrive de ta droite.",
+   [
+    "J’ai la priorité, je passe en restant attentif",
+    "Je lui cède le passage",
+    "On s’arrête tous les deux"
+   ],
+   0,
+   "Le losange jaune te met sur une route prioritaire, jusqu’au losange barré.",
+   0
+  ],
+  [
+   "prio",
+   "Panneau STOP, aucune voiture en vue. Que fais-tu ?",
+   [
+    "Je m’arrête complètement à la ligne",
+    "Je ralentis fortement sans m’arrêter",
+    "Je passe, personne ne vient"
+   ],
+   0,
+   "Au STOP, l’arrêt complet est toujours obligatoire, même sans trafic.",
+   0
+  ],
+  [
+   "prio",
+   "Tu arrives à un rond-point signalé, avec un triangle « céder le passage » à l’entrée.",
+   [
+    "Je cède à ceux qui sont dans le rond-point",
+    "J’ai la priorité, ils viennent de ma gauche",
+    "Priorité de droite"
+   ],
+   0,
+   "Dans un giratoire signalé, ceux qui y tournent déjà ont la priorité.",
+   0
+  ],
+  [
+   "prio",
+   "Une ambulance arrive derrière toi, feux bleus et sirène.",
+   [
+    "Je me range et lui libère le passage",
+    "Je garde ma vitesse, elle me dépassera",
+    "J’accélère pour ne pas la gêner"
+   ],
+   0,
+   "Feux bleus et sirène ensemble : tu dois lui céder le passage, au besoin en t’arrêtant. Ne pas le faire est une faute grave.",
+   1
+  ],
+  [
+   "prio",
+   "Carrefour sans signalisation. Un tram arrive de ta gauche.",
+   [
+    "Je laisse passer le tram",
+    "Je passe, il vient de ma gauche",
+    "Le premier arrivé passe"
+   ],
+   0,
+   "Sans signalisation contraire, le tram a la priorité, même s’il vient de gauche.",
+   0
+  ],
+  [
+   "prio",
+   "Tu sors du parking d’un supermarché vers la rue.",
+   [
+    "Je cède le passage à tous les usagers",
+    "J’ai la priorité de droite",
+    "Seuls les piétons passent avant moi"
+   ],
+   0,
+   "Quitter un parking ou une propriété, c’est une manœuvre : tu cèdes à tout le monde.",
+   0
+  ],
+  [
+   "prio",
+   "Tu tournes à gauche. Une voiture arrive en face et va tout droit.",
+   [
+    "Je la laisse passer",
+    "Je passe, j’ai mis mon clignotant",
+    "Je passe si elle vient de ma droite"
+   ],
+   0,
+   "En tournant à gauche, tu cèdes à ceux qui arrivent en face. Le refus de passage en tournant est une faute grave.",
+   1
+  ],
+  [
+   "prio",
+   "Tu débouches d’un chemin de terre sur une route asphaltée. Une voiture vient de ta gauche.",
+   [
+    "Je lui cède le passage",
+    "Elle me cède, je viens de sa droite",
+    "Le plus rapide passe"
+   ],
+   0,
+   "Un chemin de terre n’a pas la priorité de droite : tu cèdes à tous.",
+   0
+  ],
+  [
+   "prio",
+   "Tu passes un losange jaune barré. Qu’est-ce que ça change ?",
+   [
+    "La route n’est plus prioritaire, la priorité de droite reprend",
+    "Tu as la priorité au prochain carrefour",
+    "Tu dois t’arrêter"
+   ],
+   0,
+   "Losange barré : fin de la route prioritaire. Sans autre panneau, retour à la priorité de droite.",
+   0
+  ],
+  [
+   "vit",
+   "Agglomération à Bruxelles, aucun panneau de vitesse. Vitesse maximale ?",
+   [
+    "30 km/h",
+    "50 km/h",
+    "20 km/h"
+   ],
+   0,
+   "Depuis 2021, la Région de Bruxelles-Capitale est à 30 km/h par défaut en agglomération.",
+   1
+  ],
+  [
+   "vit",
+   "Agglomération en Wallonie, aucun panneau. Vitesse maximale ?",
+   [
+    "50 km/h",
+    "30 km/h",
+    "70 km/h"
+   ],
+   0,
+   "50 km/h en agglomération en Wallonie et en Flandre.",
+   1
+  ],
+  [
+   "vit",
+   "Hors agglomération en Wallonie, route ordinaire. Vitesse maximale ?",
+   [
+    "90 km/h",
+    "70 km/h",
+    "120 km/h"
+   ],
+   0,
+   "La Wallonie garde 90 km/h hors agglomération.",
+   1
+  ],
+  [
+   "vit",
+   "Hors agglomération en Flandre, route ordinaire. Vitesse maximale ?",
+   [
+    "70 km/h",
+    "90 km/h",
+    "50 km/h"
+   ],
+   0,
+   "La Flandre est passée à 70 km/h en 2017. Bruxelles aussi est à 70 km/h hors agglomération.",
+   1
+  ],
+  [
+   "vit",
+   "Vitesse maximale sur autoroute pour une voiture ?",
+   [
+    "120 km/h",
+    "130 km/h",
+    "110 km/h"
+   ],
+   0,
+   "120 km/h dans les trois régions. Le 130 est français.",
+   1
+  ],
+  [
+   "vit",
+   "Vitesse minimale sur autoroute, sauf circonstances ?",
+   [
+    "70 km/h",
+    "50 km/h",
+    "Il n’y en a pas"
+   ],
+   0,
+   "Il faut pouvoir rouler à 70 km/h au moins sur autoroute.",
+   0
+  ],
+  [
+   "vit",
+   "Zone résidentielle ou zone de rencontre. Vitesse maximale ?",
+   [
+    "20 km/h",
+    "30 km/h",
+    "10 km/h"
+   ],
+   0,
+   "20 km/h : les piétons y circulent sur toute la largeur.",
+   1
+  ],
+  [
+   "vit",
+   "Hors agglomération en Wallonie, route à 2 × 2 bandes séparées par une berme centrale.",
+   [
+    "120 km/h",
+    "90 km/h",
+    "70 km/h"
+   ],
+   0,
+   "Avec une berme centrale physique, la route à 2 × 2 bandes permet 120 km/h.",
+   1
+  ],
+  [
+   "vit",
+   "Wallonie, route à 2 × 2 bandes séparées seulement par un marquage au sol.",
+   [
+    "90 km/h",
+    "120 km/h",
+    "70 km/h"
+   ],
+   0,
+   "Sans berme centrale, tu retombes sur la limite régionale : 90 km/h en Wallonie.",
+   1
+  ],
+  [
+   "vit",
+   "Panneau 70 km/h, mais brouillard épais. À quelle vitesse roules-tu ?",
+   [
+    "Moins vite, à une vitesse adaptée à la visibilité",
+    "70 km/h, c’est autorisé",
+    "70 km/h avec les feux de détresse"
+   ],
+   0,
+   "La limite est un maximum. Tu dois toujours pouvoir t’arrêter dans la distance que tu vois.",
+   0
+  ],
+  [
+   "dep",
+   "De quel côté dépasse-t-on normalement ?",
+   [
+    "Par la gauche",
+    "Par la droite",
+    "Du côté le plus libre"
+   ],
+   0,
+   "La règle générale est le dépassement par la gauche.",
+   0
+  ],
+  [
+   "dep",
+   "La voiture devant toi met son clignotant à gauche et se place au milieu de la route pour tourner.",
+   [
+    "Je la dépasse par la droite",
+    "Je la dépasse par la gauche",
+    "Interdit de la dépasser"
+   ],
+   0,
+   "Un véhicule qui a indiqué qu’il tourne à gauche et s’est placé à gauche se dépasse par la droite.",
+   0
+  ],
+  [
+   "dep",
+   "Peux-tu dépasser dans un virage sans visibilité si la route semble libre ?",
+   [
+    "Non, jamais",
+    "Oui, si je vais vite",
+    "Oui, en klaxonnant"
+   ],
+   0,
+   "Dépasser dans un virage ou au sommet d’une côte sans visibilité est une infraction du 4e degré.",
+   1
+  ],
+  [
+   "dep",
+   "Tu approches du sommet d’une côte, derrière une camionnette lente.",
+   [
+    "Je reste derrière jusqu’à voir loin devant",
+    "Je dépasse vite avant le sommet",
+    "Je dépasse si la ligne est discontinue"
+   ],
+   0,
+   "Sans visibilité suffisante au sommet d’une côte, le dépassement est interdit. Faute très grave.",
+   1
+  ],
+  [
+   "dep",
+   "En agglomération, quel écart minimum pour dépasser un cycliste ?",
+   [
+    "1 mètre",
+    "50 centimètres",
+    "2 mètres"
+   ],
+   0,
+   "Au moins 1 m en agglomération.",
+   0
+  ],
+  [
+   "dep",
+   "Hors agglomération, quel écart minimum pour dépasser un cycliste ?",
+   [
+    "1,5 mètre",
+    "1 mètre",
+    "50 centimètres"
+   ],
+   0,
+   "Au moins 1,5 m hors agglomération.",
+   0
+  ],
+  [
+   "dep",
+   "Une voiture te dépasse. Que fais-tu ?",
+   [
+    "Je reste à droite sans accélérer",
+    "J’accélère pour l’aider à passer vite",
+    "Je freine fort"
+   ],
+   0,
+   "Celui qui est dépassé ne doit pas accélérer et serre à droite.",
+   0
+  ],
+  [
+   "dep",
+   "Panneau rond avec une voiture rouge à côté d’une voiture noire. Il signifie…",
+   [
+    "Interdiction de dépasser",
+    "Voitures en double file autorisées",
+    "Fin d’interdiction de dépasser"
+   ],
+   0,
+   "C’est l’interdiction de dépasser, sauf les deux-roues sans side-car. Ne pas la respecter est une faute grave.",
+   1
+  ],
+  [
+   "dep",
+   "Tu viens de dépasser une voiture. Ensuite ?",
+   [
+    "Je reviens à droite dès que possible sans la gêner",
+    "Je reste à gauche jusqu’à la sortie",
+    "Je me rabats juste devant elle"
+   ],
+   0,
+   "Retour à droite dès que tu peux, en laissant assez d’espace au véhicule dépassé.",
+   0
+  ],
+  [
+   "dep",
+   "Avant de commencer un dépassement, que dois-tu faire ?",
+   [
+    "Rétroviseurs, angle mort, puis clignotant",
+    "Clignotant seulement",
+    "Klaxonner puis déboîter"
+   ],
+   0,
+   "Tu vérifies que personne ne te dépasse déjà, puis tu annonces ta manœuvre.",
+   0
+  ],
+  [
+   "stat",
+   "Quelle est la différence entre arrêt et stationnement ?",
+   [
+    "L’arrêt dure le temps de faire monter, descendre ou charger",
+    "L’arrêt dure moins de 15 minutes",
+    "Il n’y en a pas"
+   ],
+   0,
+   "Au-delà du temps nécessaire pour embarquer, débarquer ou charger, tu stationnes.",
+   0
+  ],
+  [
+   "stat",
+   "Rue à double sens. De quel côté stationnes-tu ?",
+   [
+    "À droite dans le sens de la marche",
+    "Des deux côtés",
+    "Côté le moins chargé"
+   ],
+   0,
+   "Dans une rue à double sens, tu te ranges à droite.",
+   0
+  ],
+  [
+   "stat",
+   "Rue à sens unique, sans signalisation particulière. Où peux-tu stationner ?",
+   [
+    "Des deux côtés",
+    "Seulement à droite",
+    "Seulement à gauche"
+   ],
+   0,
+   "En sens unique, les deux côtés sont permis si rien ne l’interdit.",
+   0
+  ],
+  [
+   "stat",
+   "Distance minimale avant un passage pour piétons pour t’arrêter ou stationner ?",
+   [
+    "5 mètres",
+    "3 mètres",
+    "10 mètres"
+   ],
+   0,
+   "Arrêt et stationnement sont interdits sur le passage et à moins de 5 m avant.",
+   0
+  ],
+  [
+   "stat",
+   "Distance minimale d’un carrefour pour t’arrêter ou stationner ?",
+   [
+    "5 mètres",
+    "2 mètres",
+    "15 mètres"
+   ],
+   0,
+   "Pas d’arrêt ni de stationnement à moins de 5 m du carrefour.",
+   0
+  ],
+  [
+   "stat",
+   "Zone bleue, sans autre indication. Combien de temps peux-tu rester ?",
+   [
+    "2 heures avec le disque",
+    "1 heure sans disque",
+    "Illimité"
+   ],
+   0,
+   "Zone bleue : disque obligatoire, 2 heures maximum.",
+   0
+  ],
+  [
+   "stat",
+   "Peux-tu t’arrêter une minute sur une piste cyclable pour déposer quelqu’un ?",
+   [
+    "Non",
+    "Oui, avec les feux de détresse",
+    "Oui, si aucun cycliste ne vient"
+   ],
+   0,
+   "Arrêt et stationnement sont interdits sur les pistes cyclables.",
+   0
+  ],
+  [
+   "stat",
+   "Qui peut utiliser une place réservée aux personnes handicapées ?",
+   [
+    "Seulement un véhicule avec la carte spéciale",
+    "Tout le monde pour 10 minutes",
+    "Les livreurs"
+   ],
+   0,
+   "La carte de stationnement pour personnes handicapées doit être visible.",
+   0
+  ],
+  [
+   "stat",
+   "Devant l’entrée du garage d’un voisin…",
+   [
+    "Le stationnement est interdit",
+    "Je peux rester 2 heures",
+    "Je peux stationner si je reste dans la voiture"
+   ],
+   0,
+   "Stationner devant un accès carrossable est interdit.",
+   0
+  ],
+  [
+   "stat",
+   "Tu quittes ta place de stationnement le long du trottoir.",
+   [
+    "Je cède le passage à tous",
+    "J’ai la priorité, je suis à droite",
+    "Je passe en mettant mon clignotant"
+   ],
+   0,
+   "Quitter un stationnement est une manœuvre : tu cèdes à tous.",
+   0
+  ],
+  [
+   "auto",
+   "Tu t’insères sur l’autoroute depuis la bande d’accélération.",
+   [
+    "Je cède le passage à ceux déjà sur l’autoroute",
+    "Ils doivent me laisser entrer",
+    "Je m’arrête au bout de la bande"
+   ],
+   0,
+   "Tu prends leur vitesse sur la bande d’accélération et tu t’insères dans un espace libre.",
+   0
+  ],
+  [
+   "auto",
+   "Tu as raté ta sortie sur l’autoroute.",
+   [
+    "Je continue jusqu’à la suivante",
+    "Je fais marche arrière sur la bande d’arrêt d’urgence",
+    "Je m’arrête et j’attends un trou"
+   ],
+   0,
+   "Marche arrière sur autoroute : infraction du 4e degré.",
+   1
+  ],
+  [
+   "auto",
+   "Quand peux-tu utiliser la bande d’arrêt d’urgence ?",
+   [
+    "En cas de nécessité, comme une panne",
+    "Pour doubler un bouchon",
+    "Pour une pause"
+   ],
+   0,
+   "Elle sert aux urgences. L’utiliser sans nécessité est une faute grave.",
+   1
+  ],
+  [
+   "auto",
+   "Panne sur l’autoroute. À quelle distance places-tu le triangle ?",
+   [
+    "Au moins 100 m",
+    "Au moins 30 m",
+    "10 m"
+   ],
+   0,
+   "100 m sur autoroute, 30 m sur les autres routes.",
+   0
+  ],
+  [
+   "auto",
+   "Sur autoroute à trois bandes, tu as fini de dépasser un camion.",
+   [
+    "Je reviens vers la droite",
+    "Je reste au milieu",
+    "Je reste à gauche, c’est plus fluide"
+   ],
+   0,
+   "Tu roules à droite et tu ne restes pas sur la bande de gauche sans raison.",
+   0
+  ],
+  [
+   "auto",
+   "Dans un embouteillage, la file de droite avance plus vite que la tienne.",
+   [
+    "C’est permis quand la circulation roule en files",
+    "C’est un dépassement par la droite interdit",
+    "Je dois ralentir pour rester à sa hauteur"
+   ],
+   0,
+   "En circulation en files, avancer plus vite dans une file que dans l’autre n’est pas considéré comme un dépassement par la droite.",
+   0
+  ],
+  [
+   "auto",
+   "Qui n’a pas le droit de circuler sur l’autoroute ?",
+   [
+    "Cyclistes, cyclomoteurs et piétons",
+    "Les camionnettes",
+    "Les motos"
+   ],
+   0,
+   "L’autoroute est réservée aux véhicules capables de rouler à 70 km/h.",
+   0
+  ],
+  [
+   "auto",
+   "Tu vois une ouverture dans la berme centrale. Tu veux faire demi-tour.",
+   [
+    "C’est interdit",
+    "Permis s’il n’y a personne",
+    "Permis la nuit"
+   ],
+   0,
+   "Demi-tour sur autoroute : infraction du 4e degré.",
+   1
+  ],
+  [
+   "auto",
+   "Quelle distance garder avec la voiture devant toi ?",
+   [
+    "Au moins 2 secondes",
+    "Au moins 1 seconde",
+    "10 mètres"
+   ],
+   0,
+   "Compte deux secondes entre le passage de la voiture devant et le tien à un même repère.",
+   0
+  ],
+  [
+   "auto",
+   "Peux-tu t’arrêter sur la bande d’arrêt d’urgence pour régler ton GPS ?",
+   [
+    "Non",
+    "Oui, avec les feux de détresse",
+    "Oui, moins de 5 minutes"
+   ],
+   0,
+   "Régler un GPS n’est pas une nécessité. Sors à la prochaine aire.",
+   0
+  ],
+  [
+   "vul",
+   "Un piéton attend au bord du passage pour piétons.",
+   [
+    "Je m’arrête et le laisse traverser",
+    "Je passe, il n’est pas encore engagé",
+    "Je klaxonne pour le prévenir"
+   ],
+   0,
+   "Un piéton sur le point de s’engager a la priorité. Faute grave sinon.",
+   1
+  ],
+  [
+   "vul",
+   "Tu tournes à droite au feu vert. Un piéton traverse la rue où tu entres.",
+   [
+    "Je le laisse traverser",
+    "J’ai le vert, je passe",
+    "Je passe derrière lui sans ralentir"
+   ],
+   0,
+   "Le piéton engagé sur le passage passe avant toi, même avec ton feu vert.",
+   1
+  ],
+  [
+   "vul",
+   "Tu entres dans une rue cyclable, derrière deux cyclistes.",
+   [
+    "Je reste derrière eux, 30 km/h maximum",
+    "Je les dépasse avec 1 m d’écart",
+    "Je klaxonne pour qu’ils se rangent"
+   ],
+   0,
+   "Dans une rue cyclable, les voitures ne peuvent pas dépasser les cyclistes.",
+   0
+  ],
+  [
+   "vul",
+   "Dans une zone de rencontre, les piétons…",
+   [
+    "Peuvent utiliser toute la largeur de la voie",
+    "Doivent rester sur le trottoir",
+    "Cèdent le passage aux voitures"
+   ],
+   0,
+   "Zone de rencontre : 20 km/h et les piétons peuvent marcher partout. Tu ne les mets pas en danger.",
+   0
+  ],
+  [
+   "vul",
+   "En agglomération, un bus met son clignotant pour quitter son arrêt.",
+   [
+    "Je ralentis et le laisse partir",
+    "Je passe, il doit attendre",
+    "Je klaxonne"
+   ],
+   0,
+   "En agglomération, tu dois permettre au bus de quitter un arrêt signalé.",
+   0
+  ],
+  [
+   "vul",
+   "Un tram est arrêté à un arrêt sans refuge. Des voyageurs descendent sur la chaussée.",
+   [
+    "Je m’arrête et les laisse passer",
+    "Je passe lentement à côté",
+    "Je dépasse le tram par la gauche"
+   ],
+   0,
+   "Sans refuge, les voyageurs traversent ta voie : tu t’arrêtes.",
+   0
+  ],
+  [
+   "vul",
+   "Avant d’ouvrir ta portière côté rue…",
+   [
+    "Je regarde dans le rétroviseur et derrière moi",
+    "J’ouvre doucement",
+    "J’allume les feux de détresse"
+   ],
+   0,
+   "Un cycliste peut arriver. Regarde avant d’ouvrir, idéalement avec la main opposée pour te tourner.",
+   0
+  ],
+  [
+   "vul",
+   "Tu transportes un enfant de 1,20 m.",
+   [
+    "Il doit être dans un siège ou rehausseur adapté",
+    "La ceinture suffit",
+    "Il peut voyager à l’avant sans siège"
+   ],
+   0,
+   "Moins de 1,35 m : dispositif de retenue adapté obligatoire. Faute grave sinon.",
+   1
+  ],
+  [
+   "vul",
+   "Au feu rouge, un sas vélo est peint devant la ligne habituelle.",
+   [
+    "Je m’arrête avant la première ligne",
+    "Je m’arrête dans le sas s’il est vide",
+    "Le sas est réservé aux motos"
+   ],
+   0,
+   "Le sas vélo est réservé aux cyclistes. Les voitures s’arrêtent avant.",
+   0
+  ],
+  [
+   "vul",
+   "Un ballon roule sur la route devant toi.",
+   [
+    "Je ralentis, un enfant peut suivre",
+    "Je l’évite et je continue",
+    "J’accélère pour le dépasser"
+   ],
+   0,
+   "Un ballon annonce souvent un enfant qui court derrière.",
+   0
+  ],
+  [
+   "cond",
+   "Taux d’alcool maximum pour un conducteur ordinaire ?",
+   [
+    "0,5 g/l de sang",
+    "0,8 g/l de sang",
+    "0,2 g/l de sang"
+   ],
+   0,
+   "0,5 g/l, soit 0,22 mg/l d’air expiré. 0,2 g/l pour les conducteurs professionnels.",
+   0
+  ],
+  [
+   "cond",
+   "Arrêté au feu rouge, peux-tu tenir ton GSM en main pour lire un message ?",
+   [
+    "Non",
+    "Oui, la voiture est à l’arrêt",
+    "Oui, quelques secondes"
+   ],
+   0,
+   "Le GSM tenu en main est interdit tant que tu conduis, arrêts au feu compris.",
+   0
+  ],
+  [
+   "cond",
+   "La ceinture à l’arrière est…",
+   [
+    "Obligatoire",
+    "Conseillée",
+    "Obligatoire seulement sur autoroute"
+   ],
+   0,
+   "Tout le monde s’attache, à l’avant comme à l’arrière.",
+   0
+  ],
+  [
+   "cond",
+   "Long trajet en voiture. Tous les combien faire une pause ?",
+   [
+    "Environ toutes les 2 heures",
+    "Toutes les 5 heures",
+    "Seulement quand on a sommeil"
+   ],
+   0,
+   "La fatigue arrive avant qu’on la sente. Une pause toutes les 2 heures environ.",
+   0
+  ],
+  [
+   "cond",
+   "De nuit en feux de route, une voiture arrive en face.",
+   [
+    "Je passe en feux de croisement",
+    "Je garde mes feux de route",
+    "J’éteins tout"
+   ],
+   0,
+   "Les feux de route éblouissent. Tu passes en croisement pour croiser ou suivre quelqu’un.",
+   0
+  ],
+  [
+   "cond",
+   "Quand peux-tu allumer les feux de brouillard arrière ?",
+   [
+    "Quand la visibilité est sous 100 m",
+    "Dès qu’il pleut",
+    "La nuit hors agglomération"
+   ],
+   0,
+   "Seulement par brouillard, neige ou forte pluie réduisant la visibilité sous 100 m.",
+   0
+  ],
+  [
+   "cond",
+   "Sur route mouillée, ta distance de freinage…",
+   [
+    "Peut doubler",
+    "Reste la même",
+    "Diminue grâce à l’eau"
+   ],
+   0,
+   "L’adhérence baisse, la distance de freinage peut doubler. Augmente tes distances.",
+   0
+  ],
+  [
+   "cond",
+   "Quel équipement est obligatoire dans une voiture belge ?",
+   [
+    "Triangle, gilet fluorescent, extincteur, trousse de secours",
+    "Triangle seulement",
+    "Gilet et roue de secours"
+   ],
+   0,
+   "Les quatre sont obligatoires.",
+   0
+  ],
+  [
+   "cond",
+   "Ta voiture tombe en panne sur l’autoroute. Avant de sortir…",
+   [
+    "J’enfile le gilet fluorescent",
+    "Je place le triangle sans gilet",
+    "J’attends dans la voiture sur la bande"
+   ],
+   0,
+   "Gilet d’abord, puis sortie côté glissière, passagers derrière la glissière.",
+   0
+  ],
+  [
+   "cond",
+   "Passage à niveau : les feux rouges clignotent, les barrières ne bougent pas encore.",
+   [
+    "Je m’arrête",
+    "Je passe vite avant les barrières",
+    "Je passe si je ne vois pas de train"
+   ],
+   0,
+   "Feux rouges clignotants : arrêt. Passer est une infraction du 4e degré.",
+   1
+  ]
+ ]
+}

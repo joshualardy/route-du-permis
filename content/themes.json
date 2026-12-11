@@ -1,0 +1,563 @@
+{
+ "version": 2,
+ "themes": [
+  {
+   "id": "sig",
+   "name": "Signalisation",
+   "sub": "Formes des panneaux, feux et marquages.",
+   "rules": [
+    {
+     "id": "sig-r1",
+     "text": "Triangle à bord rouge : danger. Rond à bord rouge : interdiction. Rond bleu : obligation. Carré ou rectangle bleu : indication.",
+     "refs": [
+      "art. 66 à 71"
+     ],
+     "status": "verifie"
+    },
+    {
+     "id": "sig-r2",
+     "text": "Les injonctions d’un agent qualifié priment sur la signalisation et sur les règles de circulation. La signalisation prime sur les règles de circulation.",
+     "refs": [
+      "art. 6.1",
+      "art. 6.2"
+     ],
+     "status": "verifie"
+    },
+    {
+     "id": "sig-r3",
+     "text": "Feu orange fixe : tu t’arrêtes. Seule exception, tu es si près que tu ne pourrais plus t’arrêter en sécurité.",
+     "refs": [
+      "art. 61.1, 2°"
+     ],
+     "status": "verifie"
+    },
+    {
+     "id": "sig-r4",
+     "text": "Feu orange clignotant : tu passes en redoublant de prudence. Les panneaux de priorité ou la priorité de droite s’appliquent.",
+     "refs": [
+      "art. 64.1",
+      "art. 6.3"
+     ],
+     "status": "verifie"
+    },
+    {
+     "id": "sig-r5",
+     "text": "Feu rouge : interdiction de franchir la ligne d’arrêt, même pour tourner à droite. Une flèche verte allumée permet d’aller dans sa direction, à condition de céder le passage. Brûler un feu rouge : 3e degré.",
+     "refs": [
+      "art. 61.1, 1° et 5°",
+      "AR 2005"
+     ],
+     "status": "verifie"
+    },
+    {
+     "id": "sig-r6",
+     "text": "Ligne blanche continue : interdit de la franchir. 3e degré.",
+     "refs": [
+      "art. 72.2",
+      "AR 2005"
+     ],
+     "status": "verifie"
+    },
+    {
+     "id": "sig-r7",
+     "text": "Ligne jaune discontinue le long du bord : stationnement interdit le long de cette ligne.",
+     "refs": [
+      "art. 75.1, 2°"
+     ],
+     "status": "verifie"
+    }
+   ]
+  },
+  {
+   "id": "prio",
+   "name": "Priorités",
+   "sub": "Qui passe en premier au carrefour.",
+   "rules": [
+    {
+     "id": "prio-r1",
+     "text": "Sans signalisation, priorité de droite : tu cèdes le passage à qui vient de ta droite.",
+     "refs": [
+      "art. 12.3.1"
+     ],
+     "status": "verifie"
+    },
+    {
+     "id": "prio-r2",
+     "text": "Losange jaune (B9) : voie prioritaire. Losange barré (B11) : fin de la voie prioritaire.",
+     "refs": [
+      "art. 67.3"
+     ],
+     "status": "verifie"
+    },
+    {
+     "id": "prio-r3",
+     "text": "Triangle pointe en bas (B1) : céder le passage. STOP (B5) : arrêt complet puis céder le passage.",
+     "refs": [
+      "art. 67.3"
+     ],
+     "status": "verifie"
+    },
+    {
+     "id": "prio-r4",
+     "text": "Tout usager cède le passage aux véhicules sur rails, donc au tram.",
+     "refs": [
+      "art. 12.1"
+     ],
+     "status": "verifie"
+    },
+    {
+     "id": "prio-r5",
+     "text": "Dans un rond-point, la priorité de droite ne joue pas pour celui qui y circule déjà : il a la priorité sur celui qui entre.",
+     "refs": [
+      "art. 12.3.1"
+     ],
+     "status": "verifie"
+    },
+    {
+     "id": "prio-r6",
+     "text": "Quand tu entends l’avertisseur sonore spécial d’un véhicule prioritaire, tu dégages la voie et tu cèdes le passage. 3e degré sinon.",
+     "refs": [
+      "art. 37",
+      "art. 38",
+      "AR 2005"
+     ],
+     "status": "verifie"
+    },
+    {
+     "id": "prio-r7",
+     "text": "Tu cèdes à tout le monde quand tu débouches d’un chemin de terre, quand tu sors d’une propriété ou d’une place de stationnement, et quand tu fais une manœuvre.",
+     "refs": [
+      "art. 12.3.1",
+      "art. 12.4"
+     ],
+     "status": "verifie"
+    },
+    {
+     "id": "prio-r8",
+     "text": "Pour tourner à gauche, tu cèdes le passage à ceux qui arrivent en sens inverse. 3e degré sinon.",
+     "refs": [
+      "art. 19.3, 3°",
+      "AR 2005"
+     ],
+     "status": "verifie"
+    }
+   ]
+  },
+  {
+   "id": "vit",
+   "name": "Vitesses",
+   "sub": "Les chiffres à connaître par cœur. Toute erreur de vitesse est une faute grave.",
+   "rules": [
+    {
+     "id": "vit-r1",
+     "text": "Agglomération : 50 km/h selon le code fédéral. La Région bruxelloise applique 30 km/h par défaut.",
+     "refs": [
+      "art. 11.1",
+      "règle régionale"
+     ],
+     "status": "verifie"
+    },
+    {
+     "id": "vit-r2",
+     "text": "Hors agglomération : 90 km/h en Wallonie, 70 km/h en Flandre et à Bruxelles.",
+     "refs": [
+      "art. 11.2"
+     ],
+     "status": "verifie"
+    },
+    {
+     "id": "vit-r3",
+     "text": "Autoroute : 120 km/h maximum. Minimum 70 km/h, sauf panneau qui fixe moins.",
+     "refs": [
+      "art. 11.2",
+      "art. 21.2"
+     ],
+     "status": "verifie"
+    },
+    {
+     "id": "vit-r4",
+     "text": "Route à 2 × 2 bandes séparées autrement que par un marquage (berme) : 120 km/h. Séparées par un simple marquage : limite régionale.",
+     "refs": [
+      "art. 11.2"
+     ],
+     "status": "verifie"
+    },
+    {
+     "id": "vit-r5",
+     "text": "Zone résidentielle ou zone de rencontre : 20 km/h.",
+     "refs": [
+      "art. 22bis, 3°"
+     ],
+     "status": "verifie"
+    },
+    {
+     "id": "vit-r6",
+     "text": "Tu adaptes ta vitesse aux usagers, à la météo, à la visibilité et au trafic, et tu dois pouvoir t’arrêter devant tout obstacle prévisible.",
+     "refs": [
+      "art. 10.1"
+     ],
+     "status": "verifie"
+    },
+    {
+     "id": "vit-r7",
+     "text": "Tout excès de vitesse compte comme faute grave à l’examen.",
+     "refs": [
+      "be.brussels"
+     ],
+     "status": "verifie"
+    }
+   ]
+  },
+  {
+   "id": "dep",
+   "name": "Dépassement",
+   "sub": "Où, comment et quand c’est interdit.",
+   "rules": [
+    {
+     "id": "dep-r1",
+     "text": "On dépasse par la gauche.",
+     "refs": [
+      "art. 16.3"
+     ],
+     "status": "verifie"
+    },
+    {
+     "id": "dep-r2",
+     "text": "On dépasse par la droite un véhicule qui a indiqué qu’il tourne à gauche et s’est porté à gauche, et les véhicules sur rails.",
+     "refs": [
+      "art. 16.3",
+      "art. 16.9"
+     ],
+     "status": "verifie"
+    },
+    {
+     "id": "dep-r3",
+     "text": "Interdit de dépasser par la gauche dans un virage ou à l’approche d’un sommet de côte sans visibilité suffisante : 4e degré.",
+     "refs": [
+      "art. 17.2, 3°",
+      "AR 2005"
+     ],
+     "status": "verifie"
+    },
+    {
+     "id": "dep-r4",
+     "text": "Interdit aussi à l’approche d’un passage pour piétons non réglé, et dans un carrefour où joue la priorité de droite.",
+     "refs": [
+      "art. 17.2, 2° et 5°"
+     ],
+     "status": "verifie"
+    },
+    {
+     "id": "dep-r5",
+     "text": "Cycliste : au moins 1 m d’écart en agglomération, 1,5 m hors agglomération.",
+     "refs": [
+      "art. 40ter"
+     ],
+     "status": "verifie"
+    },
+    {
+     "id": "dep-r6",
+     "text": "Avant : vérifier que personne ne t’a déjà commencé à te dépasser. Après : reprendre ta place à droite dès que possible.",
+     "refs": [
+      "art. 16.4, 1°",
+      "art. 16.6"
+     ],
+     "status": "verifie"
+    },
+    {
+     "id": "dep-r7",
+     "text": "Quand on te dépasse : tu serres à droite et tu n’accélères pas.",
+     "refs": [
+      "art. 16.7"
+     ],
+     "status": "verifie"
+    }
+   ]
+  },
+  {
+   "id": "stat",
+   "name": "Arrêt et stationnement",
+   "sub": "Où laisser la voiture sans gêner personne.",
+   "rules": [
+    {
+     "id": "stat-r1",
+     "text": "Arrêt : le temps de faire monter, descendre ou charger. Au-delà, c’est du stationnement. Faire le plein compte comme stationnement.",
+     "refs": [
+      "art. 2.22",
+      "art. 2.23"
+     ],
+     "status": "verifie"
+    },
+    {
+     "id": "stat-r2",
+     "text": "On se range à droite. Sur une chaussée à sens unique, les deux côtés sont permis.",
+     "refs": [
+      "art. 23.1, 1°"
+     ],
+     "status": "verifie"
+    },
+    {
+     "id": "stat-r3",
+     "text": "Arrêt et stationnement interdits à moins de 5 m d’un passage pour piétons, à moins de 5 m d’un carrefour, et sur une piste cyclable.",
+     "refs": [
+      "art. 24"
+     ],
+     "status": "verifie"
+    },
+    {
+     "id": "stat-r4",
+     "text": "Stationnement interdit devant l’accès carrossable d’une propriété.",
+     "refs": [
+      "art. 25.1, 3°"
+     ],
+     "status": "verifie"
+    },
+    {
+     "id": "stat-r5",
+     "text": "Zone bleue : disque obligatoire les jours ouvrables de 9 h à 18 h, 2 heures maximum.",
+     "refs": [
+      "art. 27.1.2"
+     ],
+     "status": "verifie"
+    },
+    {
+     "id": "stat-r6",
+     "text": "Places pour personnes handicapées : uniquement avec la carte spéciale.",
+     "refs": [
+      "art. 27bis"
+     ],
+     "status": "verifie"
+    },
+    {
+     "id": "stat-r7",
+     "text": "Quitter sa place est une manœuvre : tu cèdes le passage à tous.",
+     "refs": [
+      "art. 12.4"
+     ],
+     "status": "verifie"
+    }
+   ]
+  },
+  {
+   "id": "auto",
+   "name": "Autoroute",
+   "sub": "S’insérer, rouler, gérer une panne.",
+   "rules": [
+    {
+     "id": "auto-r1",
+     "text": "Piétons, cyclistes et cyclomoteurs n’ont pas accès à l’autoroute.",
+     "refs": [
+      "art. 21.1"
+     ],
+     "status": "verifie"
+    },
+    {
+     "id": "auto-r2",
+     "text": "Demi-tour, marche arrière, contresens et passages par la berme sont interdits : 4e degré. Arrêt et stationnement interdits hors aires prévues.",
+     "refs": [
+      "art. 21.4",
+      "AR 2005"
+     ],
+     "status": "verifie"
+    },
+    {
+     "id": "auto-r3",
+     "text": "Circuler sur la bande d’arrêt d’urgence est interdit, sauf quelques services listés. 3e degré.",
+     "refs": [
+      "art. 9.7",
+      "AR 2005"
+     ],
+     "status": "verifie"
+    },
+    {
+     "id": "auto-r4",
+     "text": "Tu te tiens à droite et tu y reviens dès que possible.",
+     "refs": [
+      "art. 9.3.1"
+     ],
+     "status": "verifie"
+    },
+    {
+     "id": "auto-r5",
+     "text": "En circulation en files, une file qui avance plus vite qu’une autre ne dépasse pas.",
+     "refs": [
+      "art. 16.2"
+     ],
+     "status": "verifie"
+    },
+    {
+     "id": "auto-r6",
+     "text": "Panne : triangle à au moins 100 m sur autoroute, 30 m ailleurs.",
+     "refs": [
+      "art. 51.2"
+     ],
+     "status": "verifie"
+    },
+    {
+     "id": "auto-r7",
+     "text": "Distance de sécurité suffisante selon ta vitesse. Repère conseillé : 2 secondes.",
+     "refs": [
+      "art. 10.1, 2°"
+     ],
+     "status": "conseil"
+    },
+    {
+     "id": "auto-r8",
+     "text": "À l’insertion, céder le passage à ceux qui roulent déjà sur l’autoroute.",
+     "refs": [],
+     "status": "a_verifier"
+    }
+   ]
+  },
+  {
+   "id": "vul",
+   "name": "Usagers vulnérables",
+   "sub": "Piétons, cyclistes, enfants, transports en commun.",
+   "rules": [
+    {
+     "id": "vul-r1",
+     "text": "Piéton engagé ou sur le point de s’engager sur un passage non réglé : tu lui cèdes le passage. 3e degré sinon.",
+     "refs": [
+      "art. 40.4.2",
+      "AR 2005"
+     ],
+     "status": "verifie"
+    },
+    {
+     "id": "vul-r2",
+     "text": "En tournant, tu cèdes le passage aux piétons qui traversent la chaussée où tu entres.",
+     "refs": [
+      "art. 19.5"
+     ],
+     "status": "verifie"
+    },
+    {
+     "id": "vul-r3",
+     "text": "Zone cyclable (F111) : véhicules à moteur admis, mais interdits de dépasser les cyclistes. 30 km/h maximum.",
+     "refs": [
+      "art. 22novies"
+     ],
+     "status": "verifie"
+    },
+    {
+     "id": "vul-r4",
+     "text": "Zone de rencontre ou résidentielle : 20 km/h, les piétons peuvent utiliser toute la largeur.",
+     "refs": [
+      "art. 22bis"
+     ],
+     "status": "verifie"
+    },
+    {
+     "id": "vul-r5",
+     "text": "En agglomération, un bus qui clignote pour quitter son arrêt : tu le laisses partir.",
+     "refs": [
+      "art. 39"
+     ],
+     "status": "verifie"
+    },
+    {
+     "id": "vul-r6",
+     "text": "Tram à l’arrêt sans refuge : tu t’arrêtes pour laisser monter et descendre les voyageurs.",
+     "refs": [
+      "art. 40.3.2"
+     ],
+     "status": "verifie"
+    },
+    {
+     "id": "vul-r7",
+     "text": "Enfant de moins de 1,35 m : dispositif de retenue adapté. 3e degré sinon.",
+     "refs": [
+      "art. 35.1.1",
+      "AR 2005"
+     ],
+     "status": "verifie"
+    },
+    {
+     "id": "vul-r8",
+     "text": "Ouvrir une portière seulement après s’être assuré que ça ne crée ni danger ni gêne.",
+     "refs": [
+      "art. 28"
+     ],
+     "status": "verifie"
+    },
+    {
+     "id": "vul-r9",
+     "text": "Zone avancée pour cyclistes (F14) devant un feu : les autres conducteurs s’arrêtent avant.",
+     "refs": [
+      "art. 71.2"
+     ],
+     "status": "a_verifier"
+    }
+   ]
+  },
+  {
+   "id": "cond",
+   "name": "Le conducteur",
+   "sub": "Alcool, GSM, éclairage, équipement.",
+   "rules": [
+    {
+     "id": "cond-r1",
+     "text": "Alcool : 0,5 g/l de sang (0,22 mg/l d’air expiré). 0,2 g/l pour les conducteurs professionnels.",
+     "refs": [
+      "loi du 16 mars 1968, art. 34"
+     ],
+     "status": "verifie"
+    },
+    {
+     "id": "cond-r2",
+     "text": "Appareil à écran tenu en main : interdit dès que tu conduis, sauf fixé dans un support. 3e degré.",
+     "refs": [
+      "art. 8.4",
+      "AR 2005"
+     ],
+     "status": "verifie"
+    },
+    {
+     "id": "cond-r3",
+     "text": "Ceinture obligatoire pour tous, à toutes les places équipées.",
+     "refs": [
+      "art. 35.1.1"
+     ],
+     "status": "verifie"
+    },
+    {
+     "id": "cond-r4",
+     "text": "Feux de route : remplacés par les feux de croisement à l’approche d’un usager en sens inverse.",
+     "refs": [
+      "art. 30.1, 1°"
+     ],
+     "status": "verifie"
+    },
+    {
+     "id": "cond-r5",
+     "text": "Feux de brouillard arrière : seulement si brouillard, neige ou forte pluie réduisent la visibilité sous environ 100 m.",
+     "refs": [
+      "art. 30.1, 2°"
+     ],
+     "status": "verifie"
+    },
+    {
+     "id": "cond-r6",
+     "text": "Passage à niveau : barrières en mouvement ou feux rouges clignotants, tu ne t’engages pas. 4e degré.",
+     "refs": [
+      "art. 20.3",
+      "AR 2005"
+     ],
+     "status": "verifie"
+    },
+    {
+     "id": "cond-r7",
+     "text": "Long trajet : une pause toutes les 2 heures environ. Sous la pluie, la distance de freinage peut doubler.",
+     "refs": [],
+     "status": "conseil"
+    },
+    {
+     "id": "cond-r8",
+     "text": "Équipement obligatoire : triangle, gilet fluorescent, extincteur, trousse de secours.",
+     "refs": [],
+     "status": "a_verifier"
+    }
+   ]
+  }
+ ]
+}

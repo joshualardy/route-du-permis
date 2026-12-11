@@ -1,0 +1,9 @@
+{
+ "default": "BXL",
+ "checked": "2026-12-11",
+ "regions": {
+  "BXL": {"name": "Bruxelles-Capitale", "agglo": 30, "horsAgglo": 70, "autoroute": 120},
+  "WAL": {"name": "Wallonie", "agglo": 50, "horsAgglo": 90, "autoroute": 120},
+  "VLA": {"name": "Flandre", "agglo": 50, "horsAgglo": 70, "autoroute": 120}
+ }
+}

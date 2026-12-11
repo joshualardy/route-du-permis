@@ -1,0 +1,3 @@
+# Application personnelle : rien à indexer.
+User-agent: *
+Disallow: /
