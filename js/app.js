@@ -4,6 +4,7 @@ import { blank, clean, merge, wrongIds, record, today, MASTER_BOX } from "./prog
 import * as sync from "./sync.js";
 import { signSVG } from "./signs.js";
 import { sceneSVG } from "./scenes.js";
+import * as push from "./push.js";
 
 const $ = s => document.querySelector(s);
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
@@ -425,6 +426,7 @@ async function syncNow() {
 }
 async function renderSync() {
   const box = $("#syncBox");
+  renderPush();
   if (!sync.enabled()) { box.innerHTML = `<div class="card"><p>La synchronisation n’est pas configurée. Ta progression reste enregistrée sur cet appareil.</p></div>`; return; }
   const s = await sync.session();
   if (s) box.innerHTML = `<div class="card"><p>Connecté : <strong>${esc(s.user.email || "")}</strong>. ${lastSync ? "Dernière synchronisation à " + new Date(lastSync).toLocaleTimeString("fr-BE", { hour: "2-digit", minute: "2-digit" }) + "." : "Synchronisation en attente."}</p><div class="row"><button class="btn" data-act="syncnow">Synchroniser maintenant</button><button class="btn alt" data-act="signout">Se déconnecter</button></div></div>`;
@@ -451,6 +453,24 @@ async function onAuth(e) {
     m.textContent = /Invalid login/i.test(t) ? "E-mail ou mot de passe incorrect." : /confirm/i.test(t) ? "Adresse pas encore confirmée. Ouvre l’e-mail de confirmation." : /rate|many/i.test(t) ? "Trop de tentatives. Attends quelques minutes." : "Échec. Vérifie ta connexion et réessaie.";
     m.className = "msg err";
   }
+}
+async function renderPush() {
+  const box = $("#pushBox"); if (!box) return;
+  const hours = [...Array(24)].map((_, h) => `<option value="${h}">${String(h).padStart(2, "0")} h 00</option>`).join("");
+  if (!push.supported() && !(push.isIOS() && !push.standalone())) { box.innerHTML = "<p>Ce navigateur ne permet pas les notifications.</p>"; return; }
+  if (push.isIOS() && !push.standalone()) { box.innerHTML = "<p>Sur iPhone, les rappels ne fonctionnent que dans l’application installée sur l’écran d’accueil (iOS 16.4 ou plus récent). Installe-la d’abord, puis reviens ici.</p>"; return; }
+  if (!sync.enabled() || !(await sync.session())) { box.innerHTML = "<p>Connecte-toi à ton compte (plus haut) pour activer les rappels : c’est le serveur qui les envoie, même application fermée.</p>"; return; }
+  const sub = await push.current().catch(() => null);
+  box.innerHTML = `<p>${sub ? "Rappels activés sur cet appareil." : "Reçois un rappel chaque jour si tu n’as pas encore atteint ton objectif."} Aucun rappel n’est envoyé les jours où ton objectif est atteint.</p>
+   <div class="field"><label for="pushHour">Heure du rappel</label><select id="pushHour">${hours}</select></div>
+   <div class="row"><button class="btn" data-act="pushon">${sub ? "Enregistrer l’heure" : "Activer les rappels"}</button>${sub ? '<button class="btn alt" data-act="pushoff">Désactiver</button>' : ""}</div><p class="msg" id="pushMsg" aria-live="polite"></p>`;
+  $("#pushHour").value = String(S.settings.pushHour ?? 19);
+}
+async function pushOn() {
+  const m = $("#pushMsg"), h = +$("#pushHour").value; S.settings.pushHour = h; save();
+  m.textContent = "Activation…"; m.className = "msg";
+  try { await push.enable(h); m.textContent = `Rappels activés à ${String(h).padStart(2, "0")} h 00.`; m.className = "msg okm"; setTimeout(renderPush, 1200); }
+  catch (e) { m.textContent = String(e.message) === "refus" ? "Notifications refusées. Autorise-les dans les réglages du téléphone pour cette application." : String(e.message) === "compte" ? "Connecte-toi d’abord à ton compte." : "Activation impossible. Vérifie ta connexion et réessaie."; m.className = "msg err"; }
 }
 function initSync() {
   if (!sync.enabled()) return;
@@ -489,7 +509,9 @@ function act(a) {
   else if (a === "tohome") go("home");
   else if (a === "todash") go("dash");
   else if (a === "syncnow") syncNow().then(() => toast(lastSync ? "Synchronisé." : "Synchronisation impossible pour l’instant."));
-  else if (a === "signout") sync.signOut().then(renderSync);
+  else if (a === "signout") push.disable().catch(() => {}).then(() => sync.signOut()).then(renderSync);
+  else if (a === "pushon") pushOn();
+  else if (a === "pushoff") push.disable().then(() => { toast("Rappels désactivés."); renderPush(); }).catch(() => toast("Désactivation impossible pour l’instant."));
 }
 document.addEventListener("click", e => {
   const a = e.target.closest("a[data-sec]"); if (a) { e.preventDefault(); const t = document.getElementById("s-" + a.dataset.sec); if (t) t.scrollIntoView({ behavior: "smooth" }); return; }

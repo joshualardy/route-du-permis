@@ -7,15 +7,18 @@ Site statique, sans étape de compilation. Fonctionne hors connexion. Synchronis
 
 | Dossier ou fichier | Rôle |
 | --- | --- |
-| `content/themes.json` | Thèmes et règles des leçons, avec références et statut |
-| `content/questions.json` | Questions : identifiant fixe, références, sources, statut, date de vérification |
+| `content/course.json` | 13 modules, 65 chapitres : chaque bloc porte ses références |
+| `content/questions.json` | Questions : identifiant fixe, chapitre, type, références, sources, statut, date de vérification |
+| `content/signs.json` | Catalogue des 190 panneaux (art. 66 à 71) |
+| `tools/content/m1.py` à `m13.py` | Source des cours et des questions ; `python3 tools/build_v3.py` régénère `content/` |
 | `content/sources.json` | Textes officiels consultés |
 | `config/exam.json` | Barème de l'examen (Bruxelles) |
 | `config/regions.json` | Vitesses par Région |
 | `js/` | Logique : `app.js` (écrans), `store.js` (IndexedDB), `progress.js` (fusion), `sync.js` (Supabase), `config.js` (clés publiques) |
 | `sw.js`, `manifest.webmanifest`, `assets/` | Installation, hors connexion, icônes, écrans de démarrage, polices |
 | `_headers` | En-têtes de sécurité (Cloudflare Pages) |
-| `supabase/001_progress.sql` | Table de progression et règles RLS |
+| `supabase/001_progress.sql`, `002_push.sql` | Tables de progression et d’abonnements, règles RLS |
+| `worker/` | Tâche planifiée des rappels (Cloudflare) |
 | `tools/` | Scripts de génération (contenu, images, version) |
 
 ## Statuts du contenu
@@ -37,6 +40,13 @@ Ne jamais changer l'identifiant d'une question existante : la progression y est 
 
 Cloudflare : Workers & Pages > route-du-permis > Deployments > sur une version précédente, « Rollback ». Adresse : https://route-du-permis.joshua-lardy.workers.dev
 Ou `git revert` du commit fautif, puis push.
+
+## Rappels de révision (notifications)
+
+- `worker/index.js` : tâche planifiée Cloudflare (chaque heure). Elle lit les abonnements (`push_subs`) et la progression, puis envoie un rappel à l’heure choisie si l’objectif du jour n’est pas atteint.
+- `worker/webpush.js` : chiffrement Web Push (RFC 8291) et signature VAPID (RFC 8292), sans dépendance.
+- Secrets à définir dans Cloudflare (Workers & Pages > route-du-permis > Settings > Variables and Secrets, type « Secret ») : `VAPID_PRIVATE_KEY` et `SUPABASE_SECRET_KEY` (clé secrète ou service_role de Supabase). Sans eux, la tâche ne fait rien.
+- Table : `supabase/002_push.sql`.
 
 ## Ce qui ne doit jamais être dans le dépôt
 

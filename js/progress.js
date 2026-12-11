@@ -47,6 +47,7 @@ export function clean(o, validIds, moduleIds, chapterIds) {
   if (o.settings && typeof o.settings === "object") {
     if (["BXL", "WAL", "VLA"].includes(o.settings.region)) s.settings.region = o.settings.region;
     if ([10, 20, 40].includes(+o.settings.goal)) s.settings.goal = +o.settings.goal;
+    if (Number.isInteger(o.settings.pushHour) && o.settings.pushHour >= 0 && o.settings.pushHour < 24) s.settings.pushHour = o.settings.pushHour;
   }
   if (Array.isArray(o.wrong)) for (const id of o.wrong) if (validIds.has(id)) { s.q[id] = s.q[id] || { n: 1, ok: 0, wn: 1, last: num(o.updated), wrong: true, t: 0, box: 0, due: 0 }; s.q[id].wrong = true; }
   return s;

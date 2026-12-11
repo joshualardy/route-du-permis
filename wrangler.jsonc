@@ -1,9 +1,18 @@
-// Configuration Cloudflare Workers (site statique, aucun code serveur).
+// Configuration Cloudflare Workers : site statique + tâche planifiée des rappels.
+// Les secrets VAPID_PRIVATE_KEY et SUPABASE_SECRET_KEY se définissent dans le tableau de bord Cloudflare, jamais ici.
 {
   "name": "route-du-permis",
+  "main": "worker/index.js",
   "compatibility_date": "2026-12-01",
   "assets": {
     "directory": "./",
+    "binding": "ASSETS",
     "not_found_handling": "404-page"
+  },
+  "triggers": { "crons": ["0 * * * *"] },
+  "vars": {
+    "SUPABASE_URL": "https://kxcarxeaebxyawmxuivy.supabase.co",
+    "VAPID_PUBLIC_KEY": "BEk8nIH50f3l9nA8MyBBhY-Fbfv_onQ2h1jtjDW4Za0V422NNzoDGnQixJFDAdBjWvnwoTMq0VKvUAhA2B_k2gA",
+    "VAPID_SUBJECT": "https://route-du-permis.joshua-lardy.workers.dev"
   }
 }

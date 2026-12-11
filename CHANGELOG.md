@@ -1,5 +1,10 @@
 # Historique
 
+## 3.3.0 (2026-12-11) : lot D
+
+- Rappels de révision : notification quotidienne à l’heure choisie si l’objectif du jour n’est pas atteint (tâche planifiée Cloudflare, Web Push chiffré, abonnements dans Supabase avec RLS).
+- Sur iPhone : uniquement dans l’application installée (iOS 16.4 ou plus récent).
+
 ## 3.2.0 (2026-12-11) : lot C
 
 - Modules 8 à 13 rédigés : usagers vulnérables, alcool et drogues, véhicule et documents, accidents, infractions et sanctions, conduite défensive. Plus aucun chapitre provisoire : 65 chapitres.
